@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Clears the remaining style warnings from Obsidian's review: no repeated properties in the button reset rules, and no `column-gap` in the Home layout.
+
 ## 1.0.2
 
 - Clears the warnings from Obsidian's plugin review: the styles no longer use `!important`, `:has` or multi-column layout, and no longer use `all: unset` or the extended system font names.
