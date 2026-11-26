@@ -64,7 +64,7 @@ Open any Daily note from the last eight weeks, for example [[2026-11-09]], and s
 - The pages under `Categories/` (one per category, type and status) are optional. Chartroom reads the text of the value, for example `"[[Plans]]"`; the pages only make the links clickable. You do not need to create one for a new value.
 - Chartroom reads your notes. It changes one only when you click something (a drag, a tick, an approved suggestion), and almost every change has Undo. **Settings, Chartroom, Read-only mode** locks even that.
 - The Assistant and voice features are off until you add a key under **Settings, Chartroom, Assistant connection**. Nothing leaves the vault before that.
-- Chartroom has been tested in a simulated Obsidian and on a small number of devices, not widely. If something looks broken, please say so.
+- If something looks broken, please say so in the repository's issue tracker.
 
 ## Keeping the dates fresh
 

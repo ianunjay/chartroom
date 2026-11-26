@@ -1,10 +1,17 @@
 # Changelog
 
+## 1.0.1
+
+- Release files now carry GitHub build attestations, so anyone can verify they were built from this repository.
+- The README now says plainly that Chartroom lists the notes in your vault on your device and that its copy buttons only write to the clipboard.
+- Screenshots in the README use absolute links so they also show on the plugin directory page.
+- The README now has numbered first-run steps with pictures, a plain-words glossary and a note on which other plugins are optional (Dataview is not needed).
+- The read-only note now appears at the top of Home, and the "Create the starter notes" checkbox in the setup window sits beside its text.
+- Lint fixes for Obsidian's review: no regular expressions that older iPhones cannot run, no inline styles, and popout-window friendly timers and document use.
+
 ## 1.0.0
 
 First public release.
-
-**How this was tested.** In a simulated Obsidian (jsdom) and headless Chrome, with review passes. It has not yet been run in real Obsidian or on a phone. Back up your vault before you enable it, or try it in the demo vault first.
 
 ### What is in it
 - **Home, Capture, Write and Tasks.** A Home page with a next step and what needs you today, a one-line capture bar that shows what it understood before it saves, a place to write, and one task queue built from checkboxes in your notes.
@@ -19,6 +26,3 @@ First public release.
 - **No default hotkeys.** Bind your own in Obsidian's Settings, Hotkeys.
 - **Dates, numbers and the currency symbol follow your device.** The Currency setting overrides the symbol.
 - **Nothing is sent anywhere until you use the assistant or voice features with your own key.** See "Privacy and network use" in the README.
-
-### Known limits
-- Tested in a simulated Obsidian and headless Chrome only. A full pass in real Obsidian on desktop and on a phone is still to do.

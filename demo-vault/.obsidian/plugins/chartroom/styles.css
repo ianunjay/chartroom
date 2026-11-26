@@ -5276,6 +5276,8 @@ body.is-mobile .v8s-jr { min-height: 40px; }
 .hub-sa-probe { position: absolute; visibility: hidden; padding-top: env(safe-area-inset-top, 0px); }
 .hub-root textarea.hub-c1-measure { height: auto; }
 .hub-root input.hub-gw-in.hub-gw-typed { width: 190px; }
+/* The "Create the starter notes" row in the setup window: checkbox beside its text, like the rows above it. */
+label.hub-setup.r { flex-direction: row; gap: 10px; align-items: flex-start; max-height: none; overflow: visible; padding: 7px 8px; border: 1px solid var(--h-line); border-radius: 9px; cursor: pointer; }
 /* Mobile: nothing in a Chartroom page should make you scroll sideways. Strips of tabs, chips and tiles wrap onto
    more lines, kanban columns stack, and only a genuinely wide table or heatmap scrolls inside its own box.
    Everything is scoped to body.is-mobile, so desktop is untouched. */

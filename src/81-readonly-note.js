@@ -8,7 +8,7 @@ function roNote() {
     const f = PAGE_FN[id]; if (typeof f !== 'function') return;
     PAGE_FN[id] = function (...a) {
       const el = f.apply(this, a);
-      try { if (P.settings.readOnly && el && el.insertBefore && !(P.ui && P.ui.roHide)) el.insertBefore(roNote(), el.children[1] || null); } catch (e) { /* the page is shown without the note */ }
+      try { if (P.settings.readOnly && el && el.insertBefore && !(P.ui && P.ui.roHide)) el.insertBefore(roNote(), el.children.length > 1 ? el.children[1] : el.firstChild); /* after the page title, or first when the page is one block */ } catch (e) { /* the page is shown without the note */ }
       return el;
     };
   });

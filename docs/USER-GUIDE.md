@@ -22,7 +22,7 @@ You can hide pages in Settings, Chartroom. Home cannot be hidden.
 
 **For.** Freewriting, distilling a selection into a note of its own, and closing the day.
 **Reads.** Your notes, for related ones to offer. It only creates new notes; links are offered for you to copy, never inserted into your existing notes.
-**Try.** Freewrite a few lines, select the sentence that holds the idea, press **Distill**, and add one sentence of your own.
+**Try.** Type a few lines in the **Freewrite** box, select the sentence that holds the idea, press **Distill selection**, and add one sentence of your own.
 
 ## Tasks
 

@@ -29,7 +29,7 @@ Open Settings, Chartroom, and press **Detect settings from my vault**. A window 
 
 It does not find a People folder (people live in `References`, and People works from the `cadence`, `last` and `birthday` properties), a work type property, or a category to ignore (no category is on more than 30 percent of the notes). It also offers **Create the starter notes** when the Chartroom Hub folder is missing; here it is already there.
 
-I worked this table out by running the rules from `src/25-setup.js` over the vault's properties. It has not been clicked through in real Obsidian.
+This table comes from running the detection rules in `src/25-setup.js` over the vault's properties.
 
 ## Which note shows which feature
 

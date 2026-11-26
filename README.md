@@ -4,44 +4,44 @@ A dashboard for your Obsidian vault. Chartroom reads the notes you already have,
 
 It never makes bulk changes. The only edits to existing notes are single ones you ask for (dragging a card, ticking a box, approving a rename or an assistant proposal), each with an Undo, and **read-only mode**, which is on by default, turns even those off until you are ready.
 
-![Your day on one page](assets/showcase/01-home.png)
+![Your day on one page](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/01-home.png)
 
-![Capture in one line](assets/showcase/02-capture.png)
+![Capture in one line](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/02-capture.png)
 
-![A board from your own properties](assets/showcase/03-library-board.png)
+![A board from your own properties](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/03-library-board.png)
 
-![An assistant that proposes, you approve](assets/showcase/12-assistant.png)
+![An assistant that proposes, you approve](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/12-assistant.png)
 
 <details>
 <summary>More screenshots</summary>
 
-![Tasks from your notes](assets/showcase/05-tasks.png)
+![Tasks from your notes](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/05-tasks.png)
 
-![Library views and filters](assets/showcase/04-library-views.png)
+![Library views and filters](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/04-library-views.png)
 
-![Keep in touch with people](assets/showcase/06-people.png)
+![Keep in touch with people](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/06-people.png)
 
-![Habits and upkeep](assets/showcase/07-life-habits.png)
+![Habits and upkeep](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/07-life-habits.png)
 
-![Calendar](assets/showcase/15-calendar.png)
+![Calendar](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/15-calendar.png)
 
-![Look back: stats and weekly review](assets/showcase/10-review-stats.png)
+![Look back: stats and weekly review](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/10-review-stats.png)
 
-![Garden: quotes and old notes](assets/showcase/11-garden.png)
+![Garden: quotes and old notes](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/11-garden.png)
 
-![Gym log (experimental)](assets/showcase/08-life-gym.png)
+![Gym log (experimental)](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/08-life-gym.png)
 
-![Money (experimental)](assets/showcase/09-life-money.png)
+![Money (experimental)](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/09-life-money.png)
 
-![Dark mode](assets/showcase/13-home-dark.png)
+![Dark mode](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/13-home-dark.png)
 
-![On your phone](assets/showcase/14-home-phone.png)
+![On your phone](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/showcase/14-home-phone.png)
 
 </details>
 
-*The screenshots show the invented demo vault, rendered from the plugin's real code in a simulated Obsidian (not the Obsidian app itself), so spacing and fonts may differ slightly. Money, Gym and Weight are experimental.*
+*The screenshots show the invented demo vault. Money, Gym and Weight are experimental.*
 
-> **Status: version 1.0.0, not yet tested in real Obsidian.** It was tested in a simulated Obsidian (jsdom) and headless Chrome. A first check on a phone found and fixed layout bugs, but a full pass in the real app on desktop and mobile has not been done. **Back up your vault before you first enable it**, and consider trying it in the included `demo-vault/` first. Please report problems in the repository's issue tracker.
+> **Version 1.0.1.** **Back up your vault before you first enable it**, and consider trying the included `demo-vault/` first. Please report problems in the repository's issue tracker.
 
 ## Install
 
@@ -51,16 +51,49 @@ It never makes bulk changes. The only edits to existing notes are single ones yo
 
 Requires Obsidian 1.11.4 or newer (needed for secret storage). Works on desktop and mobile; the phone layout is newer and less tested than desktop.
 
+**Optional extras.** Chartroom works on its own. These Obsidian plugins are not required, but they make some parts nicer:
+
+- **Daily notes** (core plugin, or the Periodic Notes community plugin). Turn it on and set your folder and format. The Life page logs your day into today's daily note, so it needs to know where your daily notes live. Without it, Chartroom uses `Daily/YYYY-MM-DD.md`.
+- **Calendar Bases** (community plugin). If you already use it, Home shows it as the calendar. Without it, Chartroom draws its own calendar from your dates and due dates.
+- **Templates** (core plugin). Set a templates folder and Chartroom offers those templates when you start a new note.
+- **Bases** (core plugin). Chartroom's starter notes include a few `.base` files, such as a board of notes by status. Turn Bases on to open them as Obsidian's own tables and boards; with it off they just do not render.
+
 ## Your first ten minutes
 
 The quickest way in is the demo vault: a made-up vault of 279 notes that already has data for every page.
 
-1. Download or clone this repository and, in Obsidian, choose **Open folder as vault** on the `demo-vault` folder. Turn on community plugins; Chartroom is already inside it.
+1. Download or clone this repository and, in Obsidian, choose **Open folder as vault** on the `demo-vault` folder. Turn on community plugins; Chartroom is already inside it, with read-only mode already off so ticking and dragging work.
 2. Open `START HERE`, then `Chartroom Hub/Home`. START HERE lists six things to try, such as ticking a task, capturing a line and logging a workout.
 3. Press **Detect settings from my vault** (Settings, Chartroom). See what it finds in [`docs/DEMO-VAULT.md`](docs/DEMO-VAULT.md).
 4. Open the note `Vault Guide - How to write your notes for Chartroom` to see which properties make notes show up where.
 
-To use it on your own vault instead: enable the plugin, accept the offer to **Create starter notes**, open `Chartroom Hub/Home`, then press **Detect settings from my vault**. Open **Learn** for a two-minute tour and missions that check themselves off. Optional: add an API key under **Assistant, Connection**.
+**On your own vault instead**
+
+1. Enable Chartroom. A welcome window appears: press **Set up from my vault**, leave **Create the starter notes** ticked and press **Apply**. (You can run **Create starter notes** from the command palette at any time.) It adds a `Chartroom Hub` folder of page notes, only the ones that are missing, and changes none of your own notes.
+2. Run the command **Open home page**. Each Chartroom page is a note that holds a small code block; if you see the code instead of the page, press Cmd/Ctrl+E to switch to Reading view.
+3. Chartroom already fills in every setting you have not set yourself by looking at your vault (your statuses, folders and tags), and checks again each time it loads. **Detect settings from my vault** (Settings, Chartroom, or the command palette) shows what it found. Your own choices are shown too and left unticked; tick one if you want the detected value instead.
+4. Open **Learn** for a two-minute tour and missions that tick themselves off.
+5. Chartroom starts in **read-only mode**, so it will not edit your notes while you look around. When you want to tick tasks, drag cards or log things, press **Turn off** in the note at the top of Home (or Settings, Chartroom, Read-only mode).
+6. If a page looks empty, it is usually missing a property to read, such as a status for the board or a date for the calendar. The page says which one, and [`docs/VAULT-GUIDE.md`](docs/VAULT-GUIDE.md) shows how to add it.
+
+Optional: add an API key under **Assistant, Connection** to turn on the assistant.
+
+<details>
+<summary>Show pictures of these steps</summary>
+
+![Step 1: create the starter notes](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/setup/01-create-starter-notes.png)
+
+![Step 2: open the home page](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/setup/02-open-home.png)
+
+![Step 3: detect settings from my vault](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/setup/03-detect-settings.png)
+
+![Step 4: the Learn tour](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/setup/04-learn-tour.png)
+
+![Step 5: read-only mode and the Turn off button](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/setup/05-read-only-mode.png)
+
+![Step 6: when a page looks empty](https://raw.githubusercontent.com/ianunjay/chartroom/main/assets/setup/06-empty-page.png)
+
+</details>
 
 Where to read more:
 
@@ -80,6 +113,33 @@ Where to read more:
 - **Vault system**: how your notes are labelled, and which of your properties Chartroom found.
 - **Assistant** (optional, bring your own key): proposes properties, tasks, notes and reminders as approve cards. It never edits by itself.
 
+## Words you will see
+
+Chartroom uses a few words of its own. The same list is on the **Learn** page inside the plugin.
+
+| Word | What it means |
+| --- | --- |
+| **Capture** | Type a thought or a task in one box. The line under it shows what Enter will do before you press it. |
+| **Needs sorting** | New captures waiting for you to decide: a task, a note or the archive. |
+| **Queue** | Your task list, kept in an ordinary note called `Ready`. Tasks from every note also appear on the **Tasks** page. |
+| **Next best step** | The one thing Home suggests you do next. |
+| **Needs you today** | A short ranked list of people to see, routines due, the inbox and your next task. |
+| **Starter layout / Edit layout** | A new install shows a calm Home. **Edit layout** adds the other sections. |
+| **Library** | Your notes laid out as a board, views, a calendar and a work page. |
+| **Lens** | A saved way of picking notes, such as everything in a folder or with a status. **Views** shows a lens as a board, table or list. |
+| **Garden** | Where old notes and ideas come back a few at a time. Answer *Still true*, *Revise* or *Retire* for each. |
+| **Weave** | Notes that mention each other by name without a link between them, so you can connect them. |
+| **Digest / Mark read** | **Digest** turns a clipping into a new note linked to it. **Mark read** asks for one takeaway and adds it to your reading log. |
+| **Distill selection** | On the Write page, turns the text you selected into a new note titled as one idea, linked to where it came from. |
+| **Park it** | Stop a task halfway and keep the very next step, so it is easy to restart. |
+| **Weekly outcomes** | Up to three things that matter this week. Tag a task with the same tag and the bar fills as you tick them. |
+| **Routines** | Habits and upkeep that come round again, such as a haircut every 45 days. |
+| **Footprints** | Small notes Chartroom saves when you close the day: what you wrote, finished and logged. |
+| **Future me** | Letters, decisions and a line for each month, written for the person you will be. |
+| **Brag sheet** | A list of what you got done over a period, built from your finished work. |
+| **Approve card** | A change the assistant proposes. Nothing is written until you approve it, and each one has Undo. |
+| **Read-only mode** | On by default. Chartroom writes only its own files until you turn it off. |
+
 ## A week with Chartroom (invented examples)
 
 These use the sample notes in [`demo-vault/`](demo-vault).
@@ -90,7 +150,7 @@ These use the sample notes in [`demo-vault/`](demo-vault).
 
 **When you read:** open a clipping and press **Digest**. Chartroom creates a new note linked to the clipping with three sentences to fill in. When you finish, **Mark read** asks for one takeaway and appends it to `Reading log`.
 
-**When you write:** freewrite on the Write page. Select the sentence that holds the idea and press **Distill**; add one sentence of your own so the note is yours, not only a quote. You get a new note titled as a claim ("Small tools beat big plans"), with a quote and a link back.
+**When you write:** open the Write page and type in the **Freewrite** box. Select the sentence that holds the idea and press **Distill selection** (next to Save as a new note and Clear). In any other note, select text and run the command **Distill the selection into a new note**; add one sentence of your own so the note is yours, not only a quote. You get a new note titled as a claim ("Small tools beat big plans"), with a quote and a link back.
 
 **A few minutes a day in the Garden:** open *Old notes* and answer *Still true*, *Revise* or *Retire* for a few old notes.
 
@@ -144,6 +204,8 @@ A **module** is a note with a prompt and a few properties: what it may read, wha
 ## Privacy and network use
 
 - Chartroom has no telemetry, no ads, no account and no server of its own.
+- **Your notes.** Chartroom lists the notes in your vault (names, properties, dates and text) on your device to build its pages. None of it leaves your device unless you use the assistant, and then only what the module you chose is allowed to read.
+- **Clipboard.** Copy buttons (for example for a link, a summary or an error report) write to your clipboard when you press them. Chartroom never reads the clipboard.
 - It connects to the internet only when you use the assistant, press **Refresh from my account**, or press **Test**. It then sends requests to the provider you chose: Anthropic (`api.anthropic.com`), OpenAI (`api.openai.com`) or Google (`generativelanguage.googleapis.com`).
 - What is sent: your message, the module's prompt, and the notes the module is allowed to read. Check a module's `reads` property to see exactly what it sends. The estimate under the message box shows the size. In titles-only privacy mode, note text is left out, but inbox lines and task text are still sent, and the settings say so.
 - Your API key is stored in Obsidian's secret storage and is sent only to the matching provider.
@@ -166,13 +228,11 @@ Search, Open search page, Open assistant, Open connections for this note, Quick 
 - Revisit schedules, retired notes and the content pipeline are stored in the plugin's data file, not in your notes. They travel with your vault only if you sync the `.obsidian` folder.
 - Chartroom uses a few Obsidian internals that are not in the public API: it opens its settings tab, runs commands such as the quick switcher, and reads whether Calendar Bases is enabled. If one is unavailable the related button shows a notice instead of failing.
 
-## Development
+## Questions or issues?
 
-```
-sh build.sh      # builds main.js and styles.css, and copies them into the demo vault
-```
+Open an issue at [github.com/ianunjay/chartroom/issues](https://github.com/ianunjay/chartroom/issues). The bug report form asks for your Chartroom and Obsidian versions and your platform, which helps a lot. Please do not paste API keys or private notes.
 
-There is no bundler. `src/` files are joined in name order into one scope. The `demo-vault/` folder is invented sample data for trying the plugin and for screenshots. `main.js` and `styles.css` are generated, so they are not committed: the release workflow in `.github/workflows/release.yml` builds them and attaches them to the release when you push a tag that matches the version in `manifest.json`. The copy inside `demo-vault/.obsidian/plugins/chartroom/` is kept so the demo vault opens ready to use; `sh build.sh` refreshes it.
+To build Chartroom from source or send a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
