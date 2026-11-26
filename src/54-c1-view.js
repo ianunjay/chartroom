@@ -396,7 +396,7 @@ class AssistantView extends ItemView {
         Object.keys(c.set).forEach((k) => {
           const ln = c1Lines(Object.assign({}, c, { set: { [k]: c.set[k] } })), cut = (x) => String(x ? x[1] : '').replace(/^[-+ ] ?/, '').replace(new RegExp('^' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ':\\s*'), '');
           const was = cut(ln.find((x) => x[0] === 'd')), now = cut(ln.find((x) => x[0] === 'a'));
-          tab.append(h('label', { class: 'hub-as-prow' }, h('input', { type: 'checkbox', class: 'hub-cb hub-as-ptog', 'aria-label': 'Include ' + k, checked: (c.skipKeys || []).indexOf(k) < 0 ? true : null, onchange: (e) => { c.skipKeys = e.target.checked ? (c.skipKeys || []).filter((x) => x !== k) : (c.skipKeys || []).concat(k); } }),
+          tab.append(h('label', { class: 'hub-as-prow' + ((c.skipKeys || []).indexOf(k) < 0 ? '' : ' off') }, h('input', { type: 'checkbox', class: 'hub-cb hub-as-ptog', 'aria-label': 'Include ' + k, checked: (c.skipKeys || []).indexOf(k) < 0 ? true : null, onchange: (e) => { e.target.closest('label').classList.toggle('off', !e.target.checked); c.skipKeys = e.target.checked ? (c.skipKeys || []).filter((x) => x !== k) : (c.skipKeys || []).concat(k); } }),
             h('b', { text: k }), h('span', { class: 'was', text: was || 'empty' }), h('span', { class: 'now', text: now || 'empty' })));
         });
         diff.append(tab);

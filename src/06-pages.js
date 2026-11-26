@@ -209,7 +209,7 @@ function homeBody(B, L) {
   if (P.ui.focus) out.append(h('div', { class: 'hub-hm-top v8h-focus' }, focusCard())); /* a timer already running (started elsewhere) can still be stopped here; Home has no way to start one */
   const top = items.filter((x) => x.top), rest = items.filter((x) => !x.top);
   if (top.length) out.append(h('div', { class: 'hub-hm-top' }, top.map((x) => x.box)));
-  if (rest.length) out.append(h('div', { class: 'hub-hm-mas' }, rest.map((x) => x.box)));
+  if (rest.length) out.append(h('div', { class: 'hub-hm-mas' }, masonryRuns(rest.map((x) => x.box), [1, 2, 3].indexOf(Number(L.cols2)) >= 0 ? Number(L.cols2) : 2, 'hub-hm', (b) => b.classList.contains('hub-hm-wide'))));
   else if (!items.length) out.append(h('div', { class: 'hub-empty', text: 'Every section is hidden. Open Edit layout to bring some back.' }));
   if (editing) v8hEditChrome(out, items, L);
   return out;

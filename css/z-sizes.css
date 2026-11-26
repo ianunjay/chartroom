@@ -29,8 +29,8 @@
 .is-mobile .hub-hm .hub-sec > .hd .ct { min-width: 0; max-width: 100%; flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; line-height: 20px; }
 .is-mobile .hub-hm .hub-sec > .hd > :first-child + *:not(.ct):not(.ctl), .is-mobile .hub-hm .hub-sec > .hd h2 { flex: none; }
 .is-mobile .hub-hm .hub-sec > .hd .ctl { flex: 0 1 auto; min-width: 0; justify-content: flex-end; }
-.is-mobile .hub-hm .hub-sec > .hd:has(.ctl button:nth-of-type(3)) { flex-wrap: wrap; }
-.is-mobile .hub-hm .hub-sec > .hd:has(.ctl button:nth-of-type(3)) .ctl { flex: 1 1 100%; justify-content: flex-start; }
+.is-mobile .hub-hm .hub-sec > .hd.hub-m-btn3 { flex-wrap: wrap; }
+.is-mobile .hub-hm .hub-sec > .hd.hub-m-btn3 .ctl { flex: 1 1 100%; justify-content: flex-start; }
 
 /* ---------- v8z: the same by-box rule for every other page's sections (units made by 78-h-pages.js) ---------- */
 .hub-root .v8p-unit:not(.v8l-tile) { container-type: inline-size; container-name: v8z; }

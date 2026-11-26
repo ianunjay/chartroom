@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+- Clears the warnings from Obsidian's plugin review: the styles no longer use `!important`, `:has` or multi-column layout, and no longer use `all: unset` or the extended system font names.
+- The Future me page and the Home layout still arrange their cards in balanced columns, now built by the plugin instead of by CSS columns.
+- Quotes now show in a grid that fills the width, so a wide window shows three columns.
+
 ## 1.0.1
 
 - Release files now carry GitHub build attestations, so anyone can verify they were built from this repository.

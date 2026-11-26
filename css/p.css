@@ -103,7 +103,7 @@ body.is-mobile .hub-root .v8p-otiles, .hub-root .v8p-obj .v8p-otiles { }
 @container hub (max-width: 520px) { .hub-root .v8p-otiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hub-root .v8p-obj { padding: 12px; } }
 .hub-root .hub-colside .v8p-tli { grid-template-columns: 24px 10px minmax(0, 1fr); } .hub-root .hub-colside .v8p-tlk { display: none; }
 .hub-root .v8p-ptb .v8p-psearch { height: 34px; padding: 0 10px; }
-.hub-root .v8p-ptb .v8p-psearch input { flex: 1 1 auto; width: auto; min-width: 0; padding: 0 !important; box-shadow: none !important; height: 100%; font-size: var(--fs-md, 13.5px); }
+.hub-root.hub-root.hub-root.hub-root .v8p-ptb .v8p-psearch input { flex: 1 1 auto; width: auto; min-width: 0; padding: 0; box-shadow: none; height: 100%; font-size: var(--fs-md, 13.5px); }
 .hub-root .v8p-ptb .v8p-pfilter { height: 34px; }
 
 /* ----- person hub, Things we did ----- */

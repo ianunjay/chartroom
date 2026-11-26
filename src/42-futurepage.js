@@ -21,6 +21,7 @@ function pageFuture(B) {
   /* A letter that has arrived is the high-value moment, so it goes above the composer (unless you moved it yourself below). */
   const arr = grid.querySelector('[data-sec="arrived"]'), lt = grid.querySelector('[data-sec="letter"]');
   if (arr && lt && arrivedLetters().length && grid.children && Array.prototype.indexOf.call(grid.children, arr) > Array.prototype.indexOf.call(grid.children, lt)) grid.insertBefore(arr, grid.firstChild);
+  grid.replaceChildren(...masonryRuns(Array.from(grid.children), 2, 'hub-fut', (b) => b.classList.contains('w12')));
   p.append(grid);
   return p;
 }

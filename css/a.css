@@ -29,8 +29,8 @@ button.hub-btn.v8a-qa:hover { background: var(--h-accent-soft, var(--h-sunken));
 .v8a-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .v8a-t { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .v8a-ctx, .v8a-pl { font-size: 12px; color: var(--h-ink2); overflow-wrap: anywhere; }
-.v8a-links mark { background: color-mix(in srgb, var(--h-teal, #7aa2e8) 30%, transparent); color: var(--h-ink, inherit) !important; border-radius: 3px; padding: 0 2px; }
-.v8a-links mark.off { background: transparent; text-decoration: underline dashed; }
+.v8a-links.v8a-links.v8a-links.v8a-links mark { background: color-mix(in srgb, var(--h-teal, #7aa2e8) 30%, transparent); color: var(--h-ink, inherit); border-radius: 3px; padding: 0 2px; }
+.v8a-links mark.off { background: transparent; text-decoration: none; border-bottom: 1px dashed currentColor; }
 .v8a-pick { display: flex; flex-direction: column; gap: 3px; padding: 4px 0; }
 .v8a-opt { display: flex; align-items: center; gap: 4px; font-size: 12.5px; }
 .v8a-pv { border-top: 1px solid var(--h-line2); padding-top: 6px; }

@@ -39,8 +39,9 @@ function renderSections(page, reg, B, ctx, mode) {
   if (mode === 'cols') {
     const cols = { top: [], main: [], side: [], bottom: [] };
     built.forEach((x) => { const c = L.col[x.r.id] || x.r.col || 'main'; (cols[c] || cols.main).push(h('div', { class: 'sec', 'data-sec': x.r.id }, x.el)); });
-    return h('div', { class: 'hub-lay' }, cols.top.length ? h('div', { class: 'hub-coltop' }, cols.top) : null,
-      cols.main.length || cols.side.length ? h('div', { class: 'hub-cols' + (cols.side.length ? '' : ' one') }, h('div', { class: 'hub-colmain' }, cols.main), cols.side.length ? h('div', { class: 'hub-colside' }, cols.side) : null) : null,
+    const flat = cols.side.length && cols.bottom.length, mainEl = h('div', { class: 'hub-colmain' }, cols.main), sideEl = cols.side.length ? h('div', { class: 'hub-colside' }, cols.side) : null;
+    return h('div', { class: 'hub-lay' + (flat ? ' hub-lay3' : '') }, cols.top.length ? h('div', { class: 'hub-coltop' }, cols.top) : null,
+      flat ? [mainEl, sideEl] : (cols.main.length || cols.side.length ? h('div', { class: 'hub-cols' + (cols.side.length ? '' : ' one') }, mainEl, sideEl) : null),
       cols.bottom.length ? h('div', { class: 'hub-grid hub-colbottom' }, cols.bottom.map((c) => { const id = c.getAttribute('data-sec'), r = reg.find((x) => x.id === id); c.classList.add(L.span[id] || r.span || 'w4'); return c; })) : null);
   }
   return h('div', { class: 'hub-grid' }, built.map((x) => h('div', { class: L.span[x.r.id] || x.r.span, 'data-sec': x.r.id }, x.el)));

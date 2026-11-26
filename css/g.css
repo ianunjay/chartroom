@@ -44,8 +44,8 @@
 .v8g-ex { border: 1px solid var(--h-line); border-radius: 14px; background: var(--h-card); padding: 10px 12px 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .v8g-eh { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .v8g-eh-m { flex: 1 1 140px; min-width: 0; }
-.v8g-exname { border: 0; background: none; padding: 0; font: 600 16px/1.25 var(--h-serif); color: var(--h-ink); text-align: left; cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--h-ink) 22%, transparent); text-underline-offset: 3px; overflow-wrap: anywhere; }
-.v8g-exname:hover { text-decoration-color: var(--h-sage); }
+.v8g-exname { border: 0; background: none; padding: 0; font: 600 16px/1.25 var(--h-serif); color: var(--h-ink); text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.v8g-exname:hover { color: var(--h-sage); }
 .v8g-more { margin-left: auto; }
 .v8g-menu { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; padding: 6px; border-radius: 10px; background: var(--h-sunken); }
 .v8g-menu[hidden] { display: none; }

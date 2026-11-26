@@ -83,6 +83,7 @@ class HubPlugin extends Plugin {
   async onload() {
     // eslint-disable-next-line @typescript-eslint/no-this-alias -- the plugin or view is captured on purpose for callbacks
     P = this;
+    this.app.workspace.onLayoutReady(() => startMarkers());
     const saved = (await this.readData()) || {};
     await this.readLocal(saved);
     const sv = Object.assign({}, saved.settings || {});
@@ -224,7 +225,7 @@ class HubPlugin extends Plugin {
       if (this.ui.nc && this.ui.nc.w === '') this.ncWelcomeT = window.setTimeout(() => { try { if (this.ui.nc && this.ui.nc.w === '') new WelcomeModal(this.app).open(); } catch (e) { /* the Home row still offers Set up */ } }, 1200); /* one-time welcome; writes nothing to notes */
     });
   }
-  onunload() { try { window.clearTimeout(this.ncWelcomeT); } catch (e) { /* closing anyway */ } try { if (typeof v8sUnwatch === 'function') v8sUnwatch(); } catch (e) { /* closing anyway */ } try { if (this.life && typeof this.life.dispose === 'function') this.life.dispose(); } catch (e) { /* closing anyway */ } closePop(); closeTour(); hideTip(); try { this.savePlugin(); } catch (e) { /* closing anyway */ } }
+  onunload() { stopMarkers(); try { window.clearTimeout(this.ncWelcomeT); } catch (e) { /* closing anyway */ } try { if (typeof v8sUnwatch === 'function') v8sUnwatch(); } catch (e) { /* closing anyway */ } try { if (this.life && typeof this.life.dispose === 'function') this.life.dispose(); } catch (e) { /* closing anyway */ } closePop(); closeTour(); hideTip(); try { this.savePlugin(); } catch (e) { /* closing anyway */ } }
   /* Called wherever you do something a mission asks for. Marks it done once, and says so. */
   learn(id) {
     if ((id === 'capture' || id === 'triage') && this.ui && this.ui.events) this.logEvent(id); /* personal analytics counts every one, not only the first */

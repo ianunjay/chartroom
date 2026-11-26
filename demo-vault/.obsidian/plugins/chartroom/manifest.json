@@ -1,7 +1,7 @@
 {
   "id": "chartroom",
   "name": "Chartroom",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.11.4",
   "description": "A dashboard for your vault: capture, write, finish tasks, see links and habits, with a bring-your-own-key assistant that proposes changes you approve.",
   "author": "Anunjay Chouhan",

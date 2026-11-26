@@ -20,9 +20,9 @@ body.is-mobile .hub-root .v8g-rec-top .hub-seg { overflow-x: visible; }
 body.is-mobile .hub-root img, body.is-mobile .hub-root canvas, body.is-mobile .hub-root svg { max-width: 100%; }
 
 /* ---- The note that hosts a Chartroom page must never pan sideways, whatever a child does. ---- */
-body.is-mobile .markdown-preview-view:has(.hub-root),
-body.is-mobile .markdown-source-view:has(.hub-root) .cm-scroller,
-body.is-mobile .view-content:has(.hub-root) { overflow-x: hidden; }
+body.is-mobile .markdown-preview-view.hub-m-view,
+body.is-mobile .markdown-source-view.hub-m-view .cm-scroller,
+body.is-mobile .view-content.hub-m-view { overflow-x: hidden; }
 body.is-mobile .hub-root *, body.is-mobile .hub-root *::before, body.is-mobile .hub-root *::after { box-sizing: border-box; }
 body.is-mobile .hub-root .hub-sec, body.is-mobile .hub-root .hub-card, body.is-mobile .hub-root .hub-grid > * { min-width: 0; max-width: 100%; }
 body.is-mobile .hub-root { overflow-wrap: anywhere; }
@@ -40,7 +40,7 @@ body.is-mobile .hub-modal input, body.is-mobile .hub-modal select, body.is-mobil
 body.is-mobile .hub-root .hub-small, body.is-mobile .hub-root .hub-muted { font-size: 13.5px; line-height: 1.45; }
 body.is-mobile .hub-root .hub-sec { padding-inline: 14px; }
 body.is-mobile .hub-root .hub-tbl td.t { min-width: 150px; }
-body.is-mobile .hub-pop, body.is-mobile .hub-pop.hub-x1m { max-width: calc(100vw - 16px) !important; }
+body.is-mobile.is-mobile.is-mobile.is-mobile .hub-pop, body.is-mobile.is-mobile.is-mobile.is-mobile .hub-pop.hub-x1m { max-width: calc(100vw - 16px); }
 body.is-mobile .hub-modal { width: calc(100vw - 16px); max-width: 100%; }
 body.is-mobile .hub-root .hub-actions, body.is-mobile .hub-root .hub-foot { flex-wrap: wrap; gap: 8px; }
 body.is-mobile .hub-root .hub-actions > .hub-btn { flex: 1 1 auto; }
@@ -110,10 +110,10 @@ body.is-mobile .hub-root .hub-btn::after, body.is-mobile .hub-root button.hub-ch
 /* ======== Across every tab ======== */
 /* Tab strips: smaller labels so a long row (Life has nine) fits on two lines, not three. */
 body.is-mobile .hub-root .hub-tabbar .hub-tab { font-size: 14px; padding: 5px 8px 7px; min-height: 34px; gap: 5px; }
-body.is-mobile .hub-root .hub-tabbar[data-tour="tabs-life"] { column-gap: 0; }
+body.is-mobile .hub-root .hub-tabbar[data-tour="tabs-life"] { gap: 0; }
 /* Three tiles sit three across, four sit two by two, so there is never one orphan on a row. */
-body.is-mobile .hub-root .hub-tiles:has(> :nth-child(3):last-child), body.is-mobile .hub-root .hub-ktiles:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-body.is-mobile .hub-root .hub-tiles:has(> :nth-child(3):last-child) > * { padding: 8px 9px; }
+body.is-mobile .hub-root .hub-tiles.hub-m-t3, body.is-mobile .hub-root .hub-ktiles.hub-m-t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+body.is-mobile .hub-root .hub-tiles.hub-m-t3 > * { padding: 8px 9px; }
 /* Big rings and goal cards shrink; they were taller than the text they hold. */
 body.is-mobile .hub-root [class*="ring"], body.is-mobile .hub-root .hub-ring { max-width: 52px; max-height: 52px; }
 body.is-mobile .hub-root .hub-goalrow, body.is-mobile .hub-root .hub-goals > * { padding: 8px 10px; gap: 8px; }

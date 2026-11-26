@@ -4,7 +4,7 @@
 .hub-root .hub-shell.v8s-sb > .hub-main { max-width: none; }
 
 /* the sidebar view wears the live look: it is .hub-root, but not the page container, so the narrow-page rules never turn it into a strip */
-.v8s-navview { padding: 8px 8px 16px !important; overflow-y: auto; }
+.v8s-navview.v8s-navview.v8s-navview.v8s-navview { padding: 8px 8px 16px; overflow-y: auto; }
 .hub-root.v8s-navhost { container-type: normal; container-name: none; padding: 0; }
 .hub-root.v8s-navhost .hub-nav { position: static; max-height: none; overflow: visible; padding: 0 0 8px; align-items: stretch; flex-direction: column; border: 0; background: none; }
 .hub-root.v8s-navhost .hub-nav .brand { flex-direction: row; padding: 2px 8px 10px; }
@@ -33,7 +33,7 @@ body.is-mobile .v8s-crumbs .v8s-cr { min-height: 32px; }
 .v8s-jump:focus-within { border-color: var(--h-accent, var(--interactive-accent)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--h-accent, var(--interactive-accent)) 25%, transparent); }
 .v8s-jump-ico { display: grid; place-items: center; color: var(--h-faint); }
 .v8s-jump-ico .hub-i { width: 15px; height: 15px; }
-.hub-root .v8s-jump input.v8s-jump-in, .v8s-jumpmodal .v8s-jump input.v8s-jump-in { flex: 1; min-width: 0; width: auto; height: 30px; padding: 0; border: 0 !important; border-radius: 0; background: none !important; box-shadow: none !important; color: var(--h-ink); font-size: 13px; outline: none; }
+.hub-root.hub-root.hub-root.hub-root .v8s-jump input.v8s-jump-in, .v8s-jumpmodal.v8s-jumpmodal.v8s-jumpmodal.v8s-jumpmodal .v8s-jump input.v8s-jump-in { flex: 1; min-width: 0; width: auto; height: 30px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--h-ink); font-size: 13px; outline: none; }
 .v8s-jump .v8s-jump-in::placeholder { color: var(--h-faint); }
 .v8s-jump-kbd { flex: none; padding: 1px 5px; border: 1px solid var(--h-line2); border-radius: 5px; background: var(--h-sunken); color: var(--h-muted); font: inherit; font-size: 10.5px; }
 .v8s-jump-kbd:empty { display: none; }

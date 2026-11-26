@@ -85,7 +85,7 @@ body.is-mobile .hub-root .v8h-card { padding: 14px; }
 /* ----- Edit layout on every page (78-h-pages.js) ----- */
 .hub-root .v8p-bar { display: flex; align-items: center; margin: 0 0 var(--s-3); } .hub-root .v8p-sp { flex: 1; }
 .hub-root .v8p-btn.on { background: color-mix(in srgb, var(--h-teal) 14%, var(--h-card)); border-color: var(--h-teal); }
-.hub-root .v8p-hidden { display: none !important; }
+.hub-root.hub-root.hub-root.hub-root .v8p-hidden { display: none; }
 .hub-root .v8p-ed { position: relative; outline: 2px dashed color-mix(in srgb, var(--h-teal) 55%, transparent); outline-offset: 3px; border-radius: var(--r-lg); }
 .hub-root .v8p-ed > :not(.v8p-ubar) { pointer-events: none; user-select: none; }
 .hub-root .v8p-ed.v8h-drag { opacity: .45; } .hub-root .v8p-ed.v8h-over { outline-style: solid; outline-color: var(--h-teal); }

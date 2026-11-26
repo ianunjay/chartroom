@@ -1383,7 +1383,7 @@ function homeBody(B, L) {
   if (P.ui.focus) out.append(h('div', { class: 'hub-hm-top v8h-focus' }, focusCard())); /* a timer already running (started elsewhere) can still be stopped here; Home has no way to start one */
   const top = items.filter((x) => x.top), rest = items.filter((x) => !x.top);
   if (top.length) out.append(h('div', { class: 'hub-hm-top' }, top.map((x) => x.box)));
-  if (rest.length) out.append(h('div', { class: 'hub-hm-mas' }, rest.map((x) => x.box)));
+  if (rest.length) out.append(h('div', { class: 'hub-hm-mas' }, masonryRuns(rest.map((x) => x.box), [1, 2, 3].indexOf(Number(L.cols2)) >= 0 ? Number(L.cols2) : 2, 'hub-hm', (b) => b.classList.contains('hub-hm-wide'))));
   else if (!items.length) out.append(h('div', { class: 'hub-empty', text: 'Every section is hidden. Open Edit layout to bring some back.' }));
   if (editing) v8hEditChrome(out, items, L);
   return out;
@@ -2082,6 +2082,7 @@ class HubPlugin extends Plugin {
   async onload() {
     // eslint-disable-next-line @typescript-eslint/no-this-alias -- the plugin or view is captured on purpose for callbacks
     P = this;
+    this.app.workspace.onLayoutReady(() => startMarkers());
     const saved = (await this.readData()) || {};
     await this.readLocal(saved);
     const sv = Object.assign({}, saved.settings || {});
@@ -2223,7 +2224,7 @@ class HubPlugin extends Plugin {
       if (this.ui.nc && this.ui.nc.w === '') this.ncWelcomeT = window.setTimeout(() => { try { if (this.ui.nc && this.ui.nc.w === '') new WelcomeModal(this.app).open(); } catch (e) { /* the Home row still offers Set up */ } }, 1200); /* one-time welcome; writes nothing to notes */
     });
   }
-  onunload() { try { window.clearTimeout(this.ncWelcomeT); } catch (e) { /* closing anyway */ } try { if (typeof v8sUnwatch === 'function') v8sUnwatch(); } catch (e) { /* closing anyway */ } try { if (this.life && typeof this.life.dispose === 'function') this.life.dispose(); } catch (e) { /* closing anyway */ } closePop(); closeTour(); hideTip(); try { this.savePlugin(); } catch (e) { /* closing anyway */ } }
+  onunload() { stopMarkers(); try { window.clearTimeout(this.ncWelcomeT); } catch (e) { /* closing anyway */ } try { if (typeof v8sUnwatch === 'function') v8sUnwatch(); } catch (e) { /* closing anyway */ } try { if (this.life && typeof this.life.dispose === 'function') this.life.dispose(); } catch (e) { /* closing anyway */ } closePop(); closeTour(); hideTip(); try { this.savePlugin(); } catch (e) { /* closing anyway */ } }
   /* Called wherever you do something a mission asks for. Marks it done once, and says so. */
   learn(id) {
     if ((id === 'capture' || id === 'triage') && this.ui && this.ui.events) this.logEvent(id); /* personal analytics counts every one, not only the first */
@@ -4220,8 +4221,9 @@ function renderSections(page, reg, B, ctx, mode) {
   if (mode === 'cols') {
     const cols = { top: [], main: [], side: [], bottom: [] };
     built.forEach((x) => { const c = L.col[x.r.id] || x.r.col || 'main'; (cols[c] || cols.main).push(h('div', { class: 'sec', 'data-sec': x.r.id }, x.el)); });
-    return h('div', { class: 'hub-lay' }, cols.top.length ? h('div', { class: 'hub-coltop' }, cols.top) : null,
-      cols.main.length || cols.side.length ? h('div', { class: 'hub-cols' + (cols.side.length ? '' : ' one') }, h('div', { class: 'hub-colmain' }, cols.main), cols.side.length ? h('div', { class: 'hub-colside' }, cols.side) : null) : null,
+    const flat = cols.side.length && cols.bottom.length, mainEl = h('div', { class: 'hub-colmain' }, cols.main), sideEl = cols.side.length ? h('div', { class: 'hub-colside' }, cols.side) : null;
+    return h('div', { class: 'hub-lay' + (flat ? ' hub-lay3' : '') }, cols.top.length ? h('div', { class: 'hub-coltop' }, cols.top) : null,
+      flat ? [mainEl, sideEl] : (cols.main.length || cols.side.length ? h('div', { class: 'hub-cols' + (cols.side.length ? '' : ' one') }, mainEl, sideEl) : null),
       cols.bottom.length ? h('div', { class: 'hub-grid hub-colbottom' }, cols.bottom.map((c) => { const id = c.getAttribute('data-sec'), r = reg.find((x) => x.id === id); c.classList.add(L.span[id] || r.span || 'w4'); return c; })) : null);
   }
   return h('div', { class: 'hub-grid' }, built.map((x) => h('div', { class: L.span[x.r.id] || x.r.span, 'data-sec': x.r.id }, x.el)));
@@ -7612,6 +7614,7 @@ function pageFuture(B) {
   /* A letter that has arrived is the high-value moment, so it goes above the composer (unless you moved it yourself below). */
   const arr = grid.querySelector('[data-sec="arrived"]'), lt = grid.querySelector('[data-sec="letter"]');
   if (arr && lt && arrivedLetters().length && grid.children && Array.prototype.indexOf.call(grid.children, arr) > Array.prototype.indexOf.call(grid.children, lt)) grid.insertBefore(arr, grid.firstChild);
+  grid.replaceChildren(...masonryRuns(Array.from(grid.children), 2, 'hub-fut', (b) => b.classList.contains('w12')));
   p.append(grid);
   return p;
 }
@@ -10790,7 +10793,7 @@ class AssistantView extends ItemView {
         Object.keys(c.set).forEach((k) => {
           const ln = c1Lines(Object.assign({}, c, { set: { [k]: c.set[k] } })), cut = (x) => String(x ? x[1] : '').replace(/^[-+ ] ?/, '').replace(new RegExp('^' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ':\\s*'), '');
           const was = cut(ln.find((x) => x[0] === 'd')), now = cut(ln.find((x) => x[0] === 'a'));
-          tab.append(h('label', { class: 'hub-as-prow' }, h('input', { type: 'checkbox', class: 'hub-cb hub-as-ptog', 'aria-label': 'Include ' + k, checked: (c.skipKeys || []).indexOf(k) < 0 ? true : null, onchange: (e) => { c.skipKeys = e.target.checked ? (c.skipKeys || []).filter((x) => x !== k) : (c.skipKeys || []).concat(k); } }),
+          tab.append(h('label', { class: 'hub-as-prow' + ((c.skipKeys || []).indexOf(k) < 0 ? '' : ' off') }, h('input', { type: 'checkbox', class: 'hub-cb hub-as-ptog', 'aria-label': 'Include ' + k, checked: (c.skipKeys || []).indexOf(k) < 0 ? true : null, onchange: (e) => { e.target.closest('label').classList.toggle('off', !e.target.checked); c.skipKeys = e.target.checked ? (c.skipKeys || []).filter((x) => x !== k) : (c.skipKeys || []).concat(k); } }),
             h('b', { text: k }), h('span', { class: 'was', text: was || 'empty' }), h('span', { class: 'now', text: now || 'empty' })));
         });
         diff.append(tab);
@@ -27064,4 +27067,65 @@ function roNote() {
     };
   });
 })();
+/* Marker classes. A few styles depend on what an element contains (a popup holding menu rows, a note view holding a Chartroom page).
+   Instead of broad parent selectors, one observer sets a plain class on the container and the stylesheet targets that class. */
+const MARKERS = [
+  { cls: 'hub-m-mrow', host: '.hub-pop', has: '.hub-mrow' },
+  { cls: 'hub-m-back', host: '.hub-pop', has: '.hub-as-back' },
+  { cls: 'hub-m-modopt', host: '.hub-pop', has: '.hub-modopt' },
+  { cls: 'hub-m-rules', host: '.hub-modal', has: '.hub-c1-rules' },
+  { cls: 'hub-m-ask', host: '.hub-modal .hub-peek', has: ':scope > .hub-askin, :scope > .hub-fld2' },
+  { cls: 'hub-m-undo', host: '.notice', has: '.hub-undo' },
+  { cls: 'hub-m-gh', host: '.hub-cp-cards', has: '.hub-cp-gh' },
+  { cls: 'hub-m-chev', host: '.hub-nav a', has: '.hub-e1-chev' },
+  { cls: 'hub-m-navmin', host: '.hub-shell', has: ':scope > .hub-nav.min' },
+  { cls: 'hub-m-tr', host: '.hub-lp-tile', has: '.hub-lp-tr' },
+  { cls: 'hub-m-btn3', host: '.hub-hm .hub-sec > .hd', has: '.ctl button:nth-of-type(3)' },
+  { cls: 'hub-m-view', host: '.markdown-preview-view, .markdown-source-view, .view-content', has: '.hub-root' },
+  { cls: 'hub-m-t3', host: '.hub-tiles, .hub-ktiles', test: (el) => el.children.length === 3 },
+];
+let markerWatch = null;
+function markerSync(el, m) {
+  let on = false;
+  try { on = m.test ? m.test(el) : !!el.querySelector(m.has); } catch (e) { /* an unsupported selector just leaves the class off */ }
+  el.classList.toggle(m.cls, on);
+}
+function markerScan(root) {
+  MARKERS.forEach((m) => {
+    const hosts = new Set();
+    if (root.matches && root.matches(m.host)) hosts.add(root);
+    if (root.querySelectorAll) root.querySelectorAll(m.host).forEach((x) => hosts.add(x));
+    if (root.closest) { const up = root.closest(m.host); if (up) hosts.add(up); }
+    hosts.forEach((x) => markerSync(x, m));
+  });
+}
+function startMarkers() {
+  stopMarkers();
+  if (typeof MutationObserver === 'undefined' || !document.body) return;
+  markerScan(document.body);
+  markerWatch = new MutationObserver((recs) => {
+    const roots = new Set();
+    recs.forEach((r) => {
+      if (r.target && r.target.nodeType === 1) roots.add(r.target);
+      r.addedNodes.forEach((n) => { if (n.nodeType === 1) roots.add(n); });
+    });
+    roots.forEach((el) => markerScan(el));
+  });
+  markerWatch.observe(document.body, { childList: true, subtree: true });
+}
+function stopMarkers() { if (markerWatch) { markerWatch.disconnect(); markerWatch = null; } }
+
+/* Cards in balanced columns without CSS multi-column: runs of cards are split into n columns in reading order; a wide card ends a run and spans the full width. */
+function masonryRuns(boxes, n, base, isWide) {
+  const out = []; let run = [];
+  const flush = () => {
+    if (!run.length) return;
+    const per = Math.ceil(run.length / n), cols = [];
+    for (let i = 0; i < n; i++) { const part = run.slice(i * per, (i + 1) * per); if (part.length) cols.push(h('div', { class: base + '-col' }, part)); }
+    out.push(h('div', { class: base + '-seg n' + n }, cols)); run = [];
+  };
+  boxes.forEach((b) => { if (isWide(b)) { flush(); out.push(b); } else run.push(b); });
+  flush();
+  return out;
+}
 module.exports = HubPlugin;
