@@ -1,0 +1,25 @@
+/* Empty states that say what the page reads (src/80-empty.js, prefix hub-em-) */
+.hub-root .hub-em-box { display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 14px 16px; margin: 10px 0; border: 1px dashed var(--h-line, var(--background-modifier-border)); border-radius: 12px; background: var(--h-sunken, transparent); }
+.hub-root .hub-em-box > .hub-i { flex: 0 0 auto; margin-top: 2px; color: var(--h-faint); }
+.hub-root .hub-em-tx { min-width: 0; flex: 1 1 auto; }
+.hub-root .hub-em-ti { display: block; margin-bottom: 2px; }
+.hub-root .hub-em-line { margin: 0 0 4px; color: var(--h-ink, var(--text-normal)); }
+.hub-root .hub-em-line code { font-size: 0.92em; }
+.hub-root .hub-em-hint { margin: 0 0 6px; }
+.hub-root .hub-em-acts { margin-top: 8px; }
+.hub-root .hub-em-ex { display: grid; gap: 6px; margin: 8px 0; }
+.hub-root .hub-em-exrow { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.hub-root .hub-em-exrow code { overflow-wrap: anywhere; }
+.hub-root .hub-em-tag { font-size: 11.5px; color: var(--h-muted); }
+.hub-root .hub-em-fine { margin: 6px 0 0; }
+.hub-root .hub-em-ref { margin: 6px 0 0; font-size: 12.5px; }
+.hub-root .hub-em-ref > summary { cursor: pointer; color: var(--h-muted); }
+.hub-root .hub-em-ref { overflow-x: auto; }
+.hub-root .hub-em-ref table { display: table; min-width: 360px; width: 100%; border-collapse: collapse; margin-top: 6px; }
+.hub-root .hub-em-ref th, .hub-root .hub-em-ref td { text-align: left; vertical-align: top; padding: 3px 8px 3px 0; border-bottom: 1px solid var(--h-line, var(--background-modifier-border)); }
+.hub-root .hub-em-ref code { overflow-wrap: anywhere; }
+.hub-root .hub-em-props { display: grid; gap: 6px; }
+.hub-root .hub-em-prow { display: grid; grid-template-columns: minmax(90px, 0.8fr) minmax(120px, 1.4fr) minmax(70px, 0.7fr) minmax(120px, 1.2fr); gap: 8px; align-items: center; }
+.hub-root .hub-em-prow.head { color: var(--h-muted); font-size: 12px; }
+.hub-root .hub-em-miss { color: var(--h-muted); font-style: italic; }
+@media (max-width: 640px) { .hub-root .hub-em-prow { grid-template-columns: 1fr 1fr; } .hub-root .hub-em-prow.head { display: none; } }

@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - type.contains(link("Books"))
+views:
+  - type: table
+    name: Books
+    order:
+      - file.name
+      - authors
+      - status
+      - rating
+      - pages
+    sort:
+      - property: file.mtime
+        direction: DESC

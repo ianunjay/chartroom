@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - type.contains(link("Visits"))
+views:
+  - type: table
+    name: Visits
+    order:
+      - file.name
+      - date
+      - place
+      - bill
+      - rating
+      - again?
+    sort:
+      - property: date
+        direction: DESC

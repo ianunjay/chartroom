@@ -1,0 +1,40 @@
+/* ---------- v8z: sections lay out by their OWN width, not the page's ----------
+   Root cause of "Needs you today is broken in S and M": rows were switched by `@container hub` (the whole page, 760px) while S and M put
+   a section in a ~330-520px column, so the 3-column step row (icon / text / three buttons) squeezed the title to a sliver.
+   Every Home box is now a container (v8z); rows react to the box. Checked by test-harness/v8z-layout-check.js. */
+.hub-root .hub-hm-i { container-type: inline-size; container-name: v8z; }
+.hub-root .hub-step { grid-template-columns: 34px minmax(0, 1fr); }
+.hub-root .hub-step .acts { grid-column: 1 / -1; justify-content: flex-start; padding-left: 46px; }
+.hub-root .hub-step .ti, .hub-root .hub-step .tx { min-width: 0; overflow-wrap: anywhere; }
+@container v8z (min-width: 560px) {
+  .hub-root .hub-step { grid-template-columns: 34px minmax(0, 1fr) auto; }
+  .hub-root .hub-step .acts { grid-column: auto; justify-content: flex-end; padding-left: 0; }
+}
+@container v8z (max-width: 340px) { .hub-root .hub-step .acts { padding-left: 0; } }
+/* Keep writing rows: stack text above the buttons whenever the BOX is narrow, not only when the page is */
+@container v8z (max-width: 620px) {
+  .hub-root ul.hub-rows li.hub-d1-keeprow { flex-wrap: wrap; row-gap: 8px; }
+  .hub-root .hub-d1-keeprow > .tx { flex: 1 1 100%; }
+  .hub-root .hub-d1-keeprow > .acts { margin-left: 0; flex: 1 1 auto; }
+}
+/* Phones: every button is at least 40 x 40 (the header count pills keep their look and get a 40px hit area instead) */
+.is-mobile .hub-hm .hub-hm-i button:not(.ct), .is-mobile .hub-hm .hub-hm-i a.hub-btn { min-height: 40px; min-width: 40px; }
+.is-mobile .hub-hm .hub-hm-i button.ct { position: relative; }
+.is-mobile .hub-hm .hub-hm-i button.ct::after { content: ''; position: absolute; left: -4px; right: -4px; top: 50%; height: 40px; transform: translateY(-50%); }
+/* Routines / Who to see next: in a narrow box the chip and buttons wrap under the name instead of squeezing it */
+.hub-root .hub-hrow { flex-wrap: wrap; row-gap: 6px; }
+.hub-root .hub-hrow .tx { flex: 1 1 150px; }
+/* Phones: a long count pill shortens with an ellipsis so the collapse chevron stays on the title row */
+.is-mobile .hub-hm .hub-sec > .hd { flex-wrap: nowrap; }
+.is-mobile .hub-hm .hub-sec > .hd .ct { min-width: 0; max-width: 100%; flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; line-height: 20px; }
+.is-mobile .hub-hm .hub-sec > .hd > :first-child + *:not(.ct):not(.ctl), .is-mobile .hub-hm .hub-sec > .hd h2 { flex: none; }
+.is-mobile .hub-hm .hub-sec > .hd .ctl { flex: 0 1 auto; min-width: 0; justify-content: flex-end; }
+.is-mobile .hub-hm .hub-sec > .hd:has(.ctl button:nth-of-type(3)) { flex-wrap: wrap; }
+.is-mobile .hub-hm .hub-sec > .hd:has(.ctl button:nth-of-type(3)) .ctl { flex: 1 1 100%; justify-content: flex-start; }
+
+/* ---------- v8z: the same by-box rule for every other page's sections (units made by 78-h-pages.js) ---------- */
+.hub-root .v8p-unit:not(.v8l-tile) { container-type: inline-size; container-name: v8z; }
+.hub-root .v8p-unit .hub-sec { min-width: 0; }
+@container v8z (max-width: 640px) { .hub-root .hub-pipe { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hub-root .hub-wr-stats { grid-template-columns: 1fr 1fr; } }
+@container v8z (max-width: 400px) { .hub-root .hub-pipe { grid-template-columns: minmax(0, 1fr); } .hub-root .hub-wr-stat b { font-size: 28px; } .hub-root .hub-wr-stat { padding: 10px 12px; } }
+@container v8z (max-width: 460px) { .hub-root .hub-wr-stats { grid-template-columns: 1fr; } .hub-root .hub-wr-stats .hub-wr-stat:first-child { grid-column: auto; } }

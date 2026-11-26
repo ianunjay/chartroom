@@ -1,0 +1,19 @@
+/* newcomer help: welcome, Home set up row, Do this first, Learn glossary. Prefix hub-nc-. */
+.hub-root .hub-nc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; margin: 0 0 10px; border: 1px dashed var(--h-line2, var(--background-modifier-border)); border-radius: var(--r-md, 10px); font-size: var(--fs-sm, 13px); color: var(--h-muted, var(--text-muted)); }
+.hub-root .hub-nc-row .hub-nc-rt { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.hub-nc-welcome h2 { margin-top: 0; }
+.hub-nc-welcome .hub-nc-box { margin: 12px 0; padding: 10px 14px; border-radius: 10px; background: var(--background-secondary); }
+.hub-nc-welcome .hub-nc-bh { font-weight: 600; margin-bottom: 4px; }
+.hub-nc-welcome ul { margin: 0; padding-left: 18px; }
+.hub-nc-welcome li { margin: 3px 0; }
+.hub-nc-detnote { margin-top: 6px; }
+.hub-settings .hub-nc-first { margin: 0 0 14px; padding: 4px 14px 6px; border: 1px solid var(--background-modifier-border); border-radius: 12px; background: var(--background-secondary); }
+.hub-settings .hub-nc-first .hub-nc-fh { padding: 10px 0 2px; font-weight: 600; font-size: var(--font-ui-medium); }
+.hub-root .hub-nc-gl { margin: 0; display: grid; gap: 8px; }
+.hub-root .hub-nc-gl .r { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.hub-root .hub-nc-gl dt { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.hub-root .hub-nc-gl dd { margin: 0; color: var(--h-muted, var(--text-muted)); }
+@media (max-width: 560px) { .hub-root .hub-nc-gl .r { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+
+.hub-nc-welcome { max-height: 80vh; overflow: auto; }
+body.is-mobile .hub-nc-welcome .hub-btn { min-height: 44px; flex: 1 1 100%; justify-content: center; }

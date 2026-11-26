@@ -1,0 +1,18 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.inFolder("Templates")'
+    - '!file.inFolder("Chartroom Hub")'
+views:
+  - type: calendar
+    name: Created
+    startDate: note.created
+    weekStartDay: monday
+    order:
+      - file.name
+  - type: calendar
+    name: Modified
+    startDate: file.mtime
+    weekStartDay: monday
+    order:
+      - file.name

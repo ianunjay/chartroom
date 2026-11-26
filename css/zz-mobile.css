@@ -1,0 +1,131 @@
+/* Mobile: nothing in a Chartroom page should make you scroll sideways. Strips of tabs, chips and tiles wrap onto
+   more lines, kanban columns stack, and only a genuinely wide table or heatmap scrolls inside its own box.
+   Everything is scoped to body.is-mobile, so desktop is untouched. */
+body.is-mobile .hub-root, body.is-mobile .hub-root .hub-main, body.is-mobile .hub-root .hub-page { max-width: 100%; min-width: 0; overflow-x: clip; }
+body.is-mobile .hub-root .hub-tabbar,
+body.is-mobile .hub-root .hub-tabbar[data-tour="tabs-life"] { flex-wrap: wrap; overflow-x: visible; row-gap: 0; scroll-snap-type: none; }
+body.is-mobile .hub-root .hub-tab { padding: 8px 12px 10px; font-size: 16px; }
+body.is-mobile .hub-root .hub-seg { flex-wrap: wrap; max-width: 100%; }
+body.is-mobile .hub-root .hub-ktiles,
+body.is-mobile .hub-root .hub-lp-lchips,
+body.is-mobile .hub-root .v8c-kinds,
+body.is-mobile .hub-assist .hub-c1-chips,
+body.is-mobile .hub-root .hub-e1-trail .hub-e1-row:not(.hub-e1-par),
+body.is-mobile .hub-root .v8s-crumbs,
+body.is-mobile .v8s-crumbs { flex-wrap: wrap; overflow-x: visible; scroll-snap-type: none; }
+body.is-mobile .hub-root .hub-board { flex-direction: column; overflow-x: visible; align-items: stretch; }
+body.is-mobile .hub-root .hub-kcol { flex: 0 0 auto; width: 100%; }
+body.is-mobile .hub-root .hub-kcol.collapsed { flex-direction: row; width: 100%; padding: 8px 10px; }
+body.is-mobile .hub-root .v8g-rec-top .hub-seg { overflow-x: visible; }
+body.is-mobile .hub-root img, body.is-mobile .hub-root canvas, body.is-mobile .hub-root svg { max-width: 100%; }
+
+/* ---- The note that hosts a Chartroom page must never pan sideways, whatever a child does. ---- */
+body.is-mobile .markdown-preview-view:has(.hub-root),
+body.is-mobile .markdown-source-view:has(.hub-root) .cm-scroller,
+body.is-mobile .view-content:has(.hub-root) { overflow-x: hidden; }
+body.is-mobile .hub-root *, body.is-mobile .hub-root *::before, body.is-mobile .hub-root *::after { box-sizing: border-box; }
+body.is-mobile .hub-root .hub-sec, body.is-mobile .hub-root .hub-card, body.is-mobile .hub-root .hub-grid > * { min-width: 0; max-width: 100%; }
+body.is-mobile .hub-root { overflow-wrap: anywhere; }
+body.is-mobile .v8s-crumbs, body.is-mobile .hub-root .v8s-crumbs { max-width: 100%; }
+
+/* ---- Usable, not just fitting: touch targets, readable text, no iOS zoom, popovers inside the screen. ---- */
+body.is-mobile .hub-root .hub-btn, body.is-mobile .hub-root button.hub-chip, body.is-mobile .hub-root .hub-chip,
+body.is-mobile .hub-root .hub-pill-btn, body.is-mobile .hub-root .v8c-k { min-height: 44px; }
+body.is-mobile .hub-root .hub-btn.flat, body.is-mobile .hub-root .hub-btn.sm { min-height: 44px; min-width: 44px; padding-inline: 12px; }
+body.is-mobile .hub-root .hub-tab { min-height: 44px; }
+body.is-mobile .hub-root input[type="text"], body.is-mobile .hub-root input[type="search"], body.is-mobile .hub-root input:not([type]),
+body.is-mobile .hub-root input[type="number"], body.is-mobile .hub-root input[type="date"], body.is-mobile .hub-root select,
+body.is-mobile .hub-root textarea, body.is-mobile .hub-pop input, body.is-mobile .hub-pop select, body.is-mobile .hub-pop textarea,
+body.is-mobile .hub-modal input, body.is-mobile .hub-modal select, body.is-mobile .hub-modal textarea { font-size: 16px; min-height: 40px; }
+body.is-mobile .hub-root .hub-small, body.is-mobile .hub-root .hub-muted { font-size: 13.5px; line-height: 1.45; }
+body.is-mobile .hub-root .hub-sec { padding-inline: 14px; }
+body.is-mobile .hub-root .hub-tbl td.t { min-width: 150px; }
+body.is-mobile .hub-pop, body.is-mobile .hub-pop.hub-x1m { max-width: calc(100vw - 16px) !important; }
+body.is-mobile .hub-modal { width: calc(100vw - 16px); max-width: 100%; }
+body.is-mobile .hub-root .hub-actions, body.is-mobile .hub-root .hub-foot { flex-wrap: wrap; gap: 8px; }
+body.is-mobile .hub-root .hub-actions > .hub-btn { flex: 1 1 auto; }
+
+/* ---- More room on a phone: less stacking, fewer boxes inside boxes, calmer rhythm. ---- */
+body.is-mobile .hub-root .hub-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+body.is-mobile .hub-root .hub-tiles > * { padding: 12px 14px; }
+body.is-mobile .hub-root .hub-page { gap: 22px; }
+/* A card inside a card loses its frame and padding, so the content gets the width back. */
+body.is-mobile .hub-root .hub-sec .hub-sec, body.is-mobile .hub-root .hub-sec .hub-wtoday, body.is-mobile .hub-root .hub-sec .hub-card {
+  border: 0; box-shadow: none; background: transparent; padding-inline: 0; }
+body.is-mobile .hub-root .hub-sec > .hd, body.is-mobile .hub-root .hub-sec > .hub-hd { padding-bottom: 6px; }
+body.is-mobile .hub-root .hub-sec { gap: 10px; }
+/* Rows of text read at a normal size and breathe. */
+body.is-mobile .hub-root .hub-row, body.is-mobile .hub-root .hub-trow, body.is-mobile .hub-root li { line-height: 1.5; }
+body.is-mobile .hub-root .hub-row { padding-block: 10px; }
+/* Pairs of actions share the width instead of leaving a ragged edge. */
+body.is-mobile .hub-root .hub-actions, body.is-mobile .hub-root .hub-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+body.is-mobile .hub-root .hub-actions > .hub-btn, body.is-mobile .hub-root .hub-bar > .hub-btn { flex: 1 1 calc(50% - 8px); justify-content: center; }
+/* Page titles lead, intro lines stay quiet. */
+body.is-mobile .hub-root .hub-sub, body.is-mobile .hub-root .hub-kicker { font-size: 12px; letter-spacing: .06em; margin-bottom: 4px; }
+
+/* ======== Compact pass (from phone screenshots): smaller boxes, more room, clear sections ======== */
+body.is-mobile .hub-root .hub-btn, body.is-mobile .hub-root .hub-btn.flat, body.is-mobile .hub-root .hub-btn.sm { min-height: 32px; min-width: 0; padding: 3px 10px; font-size: 13px; border-radius: 10px; }
+body.is-mobile .hub-root .hub-btn.pri { min-height: 36px; }
+body.is-mobile .hub-root .hub-chip, body.is-mobile .hub-root button.hub-chip, body.is-mobile .hub-root .hub-pill-btn { min-height: 24px; padding: 1px 9px; font-size: 12px; }
+body.is-mobile .hub-root .v8c-k, body.is-mobile .hub-root .v8c-lb { min-height: 30px; padding: 2px 10px; font-size: 13px; }
+body.is-mobile .hub-root .v8c-kinds { gap: 6px; }
+body.is-mobile .hub-root .hub-tab { min-height: 38px; padding: 6px 10px 8px; font-size: 15px; }
+body.is-mobile .hub-root .hub-seg button { min-height: 28px; padding: 0 10px; font-size: 12.5px; }
+body.is-mobile .hub-root input[type="text"], body.is-mobile .hub-root input[type="search"], body.is-mobile .hub-root input:not([type]), body.is-mobile .hub-root select { min-height: 34px; }
+
+/* Sections: a clear title bar, a thin frame, and less padding inside. */
+body.is-mobile .hub-root .hub-sec { padding: 12px 12px 10px; border-radius: 12px; gap: 8px; }
+body.is-mobile .hub-root .hub-sec > .hd h2, body.is-mobile .hub-root .hub-sec .hd h2 { font-size: 15px; font-weight: 650; }
+body.is-mobile .hub-root .hub-page { gap: 14px; }
+body.is-mobile .hub-root .hub-tiles { gap: 8px; }
+body.is-mobile .hub-root .hub-tiles > * { padding: 9px 11px; border-radius: 10px; }
+body.is-mobile .hub-root .hub-ktiles { gap: 8px; }
+body.is-mobile .hub-root .hub-ktile, body.is-mobile .hub-root .hub-ktiles > * { padding: 9px 11px; }
+
+/* Capture bar: the text box gets the width; icon and mic shrink. */
+body.is-mobile .hub-root .hub-cp-comp .hub-cbig, body.is-mobile .hub-root .hub-cbig { gap: 6px; min-height: 48px; padding: 4px 4px 4px 10px; border-radius: 16px; }
+body.is-mobile .hub-root .hub-cbig > :first-child:not(input) { display: none; }
+body.is-mobile .hub-root .hub-cbig input, body.is-mobile .hub-root .hub-cp-comp .hub-cbig input { flex: 1 1 auto; min-width: 90px; height: 40px; font-size: 16px; }
+body.is-mobile .hub-root .hub-cbig .hub-btn { flex: none; }
+
+/* Task rows: one tidy line, small actions beneath, no wasted air. */
+body.is-mobile .hub-root .hub-tkrow { padding-block: 6px; gap: 8px; }
+body.is-mobile .hub-root .hub-tkrow .acts { display: flex; gap: 2px; flex-wrap: wrap; margin-left: 0; }
+body.is-mobile .hub-root .hub-tkrow .acts .hub-btn { min-height: 26px; padding: 0 8px; font-size: 12px; background: transparent; }
+body.is-mobile .hub-root .hub-tkrow .acts .hub-btn:not(.flat) { background: color-mix(in srgb, var(--h-ink) 6%, transparent); }
+
+/* Gym records: the three numbers sit side by side instead of three tall cards. */
+body.is-mobile .hub-root .v8g-rec-v, body.is-mobile .hub-root .v8g-dr-t { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+body.is-mobile .hub-root .v8g-rc { padding: 7px 8px; border-radius: 10px; }
+body.is-mobile .hub-root .v8g-rc em { font-size: 9.5px; letter-spacing: .05em; line-height: 1.2; }
+body.is-mobile .hub-root .v8g-rc b { font-size: 17px; }
+body.is-mobile .hub-root .v8g-rc span { font-size: 10.5px; }
+body.is-mobile .hub-root .v8g-exname { font-size: 15px; padding: 0; background: none; }
+body.is-mobile .hub-root .v8g-rec { padding: 8px 0; gap: 4px; }
+/* Small to look at, still easy to hit: an invisible 44px target behind each compact control. */
+body.is-mobile .hub-root .hub-btn, body.is-mobile .hub-root button.hub-chip, body.is-mobile .hub-root .v8c-k, body.is-mobile .hub-root .hub-seg button { position: relative; }
+body.is-mobile .hub-root .hub-btn::after, body.is-mobile .hub-root button.hub-chip::after, body.is-mobile .hub-root .v8c-k::after, body.is-mobile .hub-root .hub-seg button::after {
+  content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+
+/* ======== Across every tab ======== */
+/* Tab strips: smaller labels so a long row (Life has nine) fits on two lines, not three. */
+body.is-mobile .hub-root .hub-tabbar .hub-tab { font-size: 14px; padding: 5px 8px 7px; min-height: 34px; gap: 5px; }
+body.is-mobile .hub-root .hub-tabbar[data-tour="tabs-life"] { column-gap: 0; }
+/* Three tiles sit three across, four sit two by two, so there is never one orphan on a row. */
+body.is-mobile .hub-root .hub-tiles:has(> :nth-child(3):last-child), body.is-mobile .hub-root .hub-ktiles:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+body.is-mobile .hub-root .hub-tiles:has(> :nth-child(3):last-child) > * { padding: 8px 9px; }
+/* Big rings and goal cards shrink; they were taller than the text they hold. */
+body.is-mobile .hub-root [class*="ring"], body.is-mobile .hub-root .hub-ring { max-width: 52px; max-height: 52px; }
+body.is-mobile .hub-root .hub-goalrow, body.is-mobile .hub-root .hub-goals > * { padding: 8px 10px; gap: 8px; }
+/* Helper paragraphs and empty states take less room. */
+body.is-mobile .hub-root .hub-explain, body.is-mobile .hub-root .hub-empty { padding: 10px 12px; font-size: 13px; line-height: 1.45; }
+body.is-mobile .hub-root h1, body.is-mobile .hub-root .hub-pagetitle { font-size: 26px; margin-block: 2px 6px; }
+/* Goals and streaks: three compact rows with a small ring instead of three tall cards. */
+body.is-mobile .hub-root .hub-bigrings { gap: 6px; }
+body.is-mobile .hub-root .hub-bigrings .br { padding: 8px 10px; gap: 10px; border-radius: 10px; align-items: center; }
+body.is-mobile .hub-root .hub-bigrings .br svg, body.is-mobile .hub-root .hub-bigrings .br > :first-child { width: 48px; height: 48px; flex: none; }
+body.is-mobile .hub-root .hub-bigrings .n b { font-size: 19px; }
+
+/* Section collapse arrows keep their size on a narrow screen instead of being squeezed to a dash. */
+.hub-root .hub-sec .hub-collapse { flex: 0 0 28px; min-width: 28px; }
+.hub-root .hub-sec .hub-collapse .hub-i { flex: none; min-width: 14px; }

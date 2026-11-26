@@ -1,0 +1,30 @@
+name: Release
+
+# Push a tag that matches the version in manifest.json (for example 1.0.1, with no leading v).
+# The workflow builds main.js and styles.css, then attaches main.js, manifest.json and styles.css to a GitHub release.
+on:
+  push:
+    tags:
+      - "[0-9]+.[0-9]+.[0-9]+"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check the tag matches manifest.json and versions.json
+        run: |
+          test "$(node -p "require('./manifest.json').version")" = "${GITHUB_REF_NAME}"
+          node -e "const v=require('./versions.json'),m=require('./manifest.json');if(v[m.version]!==m.minAppVersion){console.error('versions.json does not match manifest.json');process.exit(1)}"
+      - name: Build
+        run: sh build.sh
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${GITHUB_REF_NAME}" main.js manifest.json styles.css --title "${GITHUB_REF_NAME}" --generate-notes

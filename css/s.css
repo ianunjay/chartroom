@@ -1,0 +1,65 @@
+/* ===== sidebar menu, breadcrumbs, jump box, shortcut settings (prefix v8s-) ===== */
+.v8s-nonav { display: none; }
+.hub-root .hub-shell.v8s-sb { display: block; }
+.hub-root .hub-shell.v8s-sb > .hub-main { max-width: none; }
+
+/* the sidebar view wears the live look: it is .hub-root, but not the page container, so the narrow-page rules never turn it into a strip */
+.v8s-navview { padding: 8px 8px 16px !important; overflow-y: auto; }
+.hub-root.v8s-navhost { container-type: normal; container-name: none; padding: 0; }
+.hub-root.v8s-navhost .hub-nav { position: static; max-height: none; overflow: visible; padding: 0 0 8px; align-items: stretch; flex-direction: column; border: 0; background: none; }
+.hub-root.v8s-navhost .hub-nav .brand { flex-direction: row; padding: 2px 8px 10px; }
+.hub-root.v8s-navhost .hub-nav .hub-navtog { display: none; }
+.hub-root.v8s-navhost .hub-nav .sp { flex: 0 0 8px; min-height: 8px; }
+body.is-mobile .hub-root.v8s-navhost .hub-nav a { min-height: 44px; }
+body.is-mobile .hub-root.v8s-navhost .hub-nav a.hub-e1-sub { min-height: 40px; }
+
+/* breadcrumbs: a slim sticky bar above the page */
+.v8s-crumbs { display: flex; align-items: center; flex-wrap: nowrap; gap: 1px; min-height: 30px; margin: 0 0 4px; padding: 2px 0; overflow-x: auto; scrollbar-width: none; font-size: 12.5px; color: var(--h-muted); position: sticky; top: var(--v8s-top, 0px); z-index: 40; background: var(--background-primary); border-bottom: 1px solid var(--h-line); box-shadow: 0 -6px 0 var(--background-primary); }
+.v8s-crumbs::-webkit-scrollbar { display: none; }
+.v8s-crumbs .v8s-cr { flex: none; display: inline-flex; align-items: center; height: auto; min-height: 24px; padding: 2px 7px; border: 0; border-radius: 7px; background: none; box-shadow: none; color: var(--h-muted); font: inherit; font-size: 12.5px; white-space: nowrap; cursor: pointer; }
+.v8s-crumbs button.v8s-cr:hover { background: var(--h-hover); color: var(--h-ink); }
+.v8s-crumbs button.v8s-cr:focus-visible { outline: 2px solid var(--h-ring, var(--interactive-accent)); outline-offset: 1px; }
+.v8s-crumbs .v8s-cr.cur { color: var(--h-ink); font-weight: 600; cursor: default; }
+.v8s-crumbs .v8s-sep { flex: none; color: var(--h-faint); user-select: none; }
+.v8s-crumbs .v8s-cr-menu { padding: 2px 6px; margin-right: 4px; }
+.v8s-crumbs .v8s-cr-menu .hub-i { width: 15px; height: 15px; }
+/* a phone: with the menu in the drawer the crumb bar is the sticky bar and sits just below the status bar (--hub-stick, measured by hubStickNav); with the inline strip it scrolls with the page */
+body.is-mobile .hub-shell.v8s-sb .v8s-crumbs { margin: 0 0 6px; padding: 4px 6px; }
+body.is-mobile .hub-shell:not(.v8s-sb) .v8s-crumbs { position: static; }
+body.is-mobile .v8s-crumbs .v8s-cr { min-height: 32px; }
+
+/* Jump to or create */
+.v8s-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; box-sizing: border-box; min-height: 32px; margin: 0 0 10px; padding: 0 8px; border: 1px solid var(--h-line2); border-radius: 10px; background: var(--h-card); }
+.v8s-jump:focus-within { border-color: var(--h-accent, var(--interactive-accent)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--h-accent, var(--interactive-accent)) 25%, transparent); }
+.v8s-jump-ico { display: grid; place-items: center; color: var(--h-faint); }
+.v8s-jump-ico .hub-i { width: 15px; height: 15px; }
+.hub-root .v8s-jump input.v8s-jump-in, .v8s-jumpmodal .v8s-jump input.v8s-jump-in { flex: 1; min-width: 0; width: auto; height: 30px; padding: 0; border: 0 !important; border-radius: 0; background: none !important; box-shadow: none !important; color: var(--h-ink); font-size: 13px; outline: none; }
+.v8s-jump .v8s-jump-in::placeholder { color: var(--h-faint); }
+.v8s-jump-kbd { flex: none; padding: 1px 5px; border: 1px solid var(--h-line2); border-radius: 5px; background: var(--h-sunken); color: var(--h-muted); font: inherit; font-size: 10.5px; }
+.v8s-jump-kbd:empty { display: none; }
+.v8s-jump-list { display: none; flex: 0 0 100%; order: 3; box-sizing: border-box; max-height: 340px; overflow-y: auto; margin: 0 -8px; padding: 4px; border-top: 1px solid var(--h-line); }
+.v8s-jump-list.open { display: block; }
+.v8s-jg { padding: 8px 8px 2px; font-size: 10.5px; text-transform: uppercase; letter-spacing: .07em; color: var(--h-muted); }
+.v8s-jr { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 8px; color: var(--h-ink2); font-size: 13px; cursor: pointer; }
+.v8s-jr .hub-i { flex: none; width: 15px; height: 15px; color: var(--h-muted); }
+.v8s-jr.on, .v8s-jr:hover { background: var(--h-hover); color: var(--h-ink); }
+.v8s-jr.mk .hub-i { color: var(--h-accent, var(--interactive-accent)); }
+.v8s-jt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.v8s-js { flex: none; font-size: 11.5px; color: var(--h-faint); }
+body.is-mobile .v8s-jr { min-height: 40px; }
+.hub-nav > .v8s-jump { margin: 0 4px 10px; }
+.hub-nav.min > .v8s-jump { display: none; }
+.hub-nav > .v8s-jump .v8s-jump-kbd { display: none; }
+@container hub (max-width: 940px) { .hub-nav > .v8s-jump { display: none; } }
+.v8s-jumpmodal .v8s-jump { margin: 4px 0 0; }
+.v8s-jumpmodal .v8s-jump-list { max-height: 50vh; }
+
+/* settings: the shortcut list */
+.v8s-keyrow { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--background-modifier-border); }
+.v8s-keyname { display: flex; flex-direction: column; min-width: 0; }
+.v8s-key { padding: 2px 8px; border: 1px solid var(--background-modifier-border); border-radius: 6px; background: var(--background-secondary); font-size: 12px; white-space: nowrap; }
+.v8s-key.rec { border-color: var(--interactive-accent); color: var(--interactive-accent); }
+.v8s-keymsg { grid-column: 1 / -1; color: var(--text-muted); }
+.v8s-keymsg:empty { display: none; }
+@media (max-width: 560px) { .v8s-keyrow { grid-template-columns: minmax(0, 1fr) auto; } .v8s-keyrow .hub-btn { justify-self: start; } }
+

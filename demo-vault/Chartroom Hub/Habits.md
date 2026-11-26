@@ -1,0 +1,465 @@
+---
+categories:
+  - "[[Plans]]"
+type:
+  - "[[Habits]]"
+created: 2025-09-02T20:10:00
+modified: 2026-11-13T21:40:00
+---
+Every habit and routine I track, in one note. Chartroom reads this note and adds a line each time I log something. I can edit any line by hand.
+
+> [!info] How this note works
+> Chartroom reads this note itself. It does not need Dataview or any other plugin.
+> One line under Habits per routine, like `Gym :: 3 a week` or `Haircut :: every 45 days`. Every 14 days or more counts as upkeep, anything else as a habit; end the line with the word `habit` or `upkeep` to choose. `paused` hides a line for a while. Add `from 2026-12-01` to start it on a later day.
+> One line under Log each time you do it, like `2026-11-13 :: Gym :: what I did`. The note after the second `::` is optional.
+> The `::` separator is the same one Dataview reads in inline fields, so you can query these lines with Dataview if you install it. Chartroom never depends on it.
+
+## Habits
+- Run :: 3 a week
+- Read before bed :: daily
+- Cook at home :: 4 a week
+- Stretch :: every 2 days
+- Write 100 words :: 5 a week
+- Water the plants :: 2 a week
+- Meditate ::
+- Gym :: 3 a week habit
+- Weigh in :: 1 a week habit
+- Guitar :: 2 a week paused
+- Haircut :: every 45 days
+- Dentist cleaning :: every 180 days
+- Back up the laptop :: every 30 days
+- Deep clean the fridge :: every 60 days
+- Update the net worth sheet :: every 30 days
+- Replace the water filter :: every 180 days upkeep
+- Renew the library card :: every 365 days from 2026-12-20 upkeep
+- Wash the gym bag :: every 30 days upkeep
+
+## Log
+- 2025-11-29 :: Dentist cleaning
+- 2026-05-28 :: Replace the water filter
+- 2026-06-02 :: Dentist cleaning
+- 2026-07-07 :: Deep clean the fridge
+- 2026-08-11 :: Meditate
+- 2026-08-11 :: Read before bed
+- 2026-08-11 :: Run :: hill repeats
+- 2026-08-11 :: Stretch :: hips and hamstrings
+- 2026-08-11 :: Write 100 words :: journal
+- 2026-08-12 :: Cook at home :: sheet-pan chicken
+- 2026-08-12 :: Guitar :: one chord at a time
+- 2026-08-12 :: Meditate :: 10 min, wandered
+- 2026-08-12 :: Read before bed :: 20 pages
+- 2026-08-12 :: Run :: easy 5k
+- 2026-08-12 :: Stretch :: 10 min
+- 2026-08-12 :: Water the plants
+- 2026-08-12 :: Write 100 words :: Plateful notes
+- 2026-08-13 :: Haircut
+- 2026-08-13 :: Read before bed :: 10 pages, fell asleep
+- 2026-08-13 :: Run :: 5k with Imani
+- 2026-08-13 :: Stretch
+- 2026-08-13 :: Water the plants
+- 2026-08-13 :: Write 100 words :: Plateful notes
+- 2026-08-14 :: Cook at home :: sheet-pan chicken
+- 2026-08-14 :: Meditate
+- 2026-08-14 :: Read before bed
+- 2026-08-14 :: Water the plants
+- 2026-08-14 :: Write 100 words :: journal
+- 2026-08-15 :: Cook at home
+- 2026-08-15 :: Read before bed :: 10 pages, fell asleep
+- 2026-08-15 :: Stretch
+- 2026-08-15 :: Write 100 words
+- 2026-08-16 :: Meditate
+- 2026-08-16 :: Read before bed
+- 2026-08-16 :: Run :: 5k with Imani
+- 2026-08-16 :: Stretch :: 10 min
+- 2026-08-16 :: Write 100 words :: Plateful notes
+- 2026-08-17 :: Cook at home :: soup
+- 2026-08-17 :: Read before bed
+- 2026-08-17 :: Stretch :: hips and hamstrings
+- 2026-08-17 :: Update the net worth sheet
+- 2026-08-17 :: Write 100 words :: journal
+- 2026-08-18 :: Back up the laptop
+- 2026-08-18 :: Meditate :: 5 min
+- 2026-08-18 :: Read before bed :: The Long Quiet
+- 2026-08-18 :: Run :: easy 5k
+- 2026-08-18 :: Write 100 words :: Plateful notes
+- 2026-08-19 :: Cook at home :: tacos night
+- 2026-08-19 :: Run :: long run, 10k along the pier
+- 2026-08-19 :: Stretch :: hips and hamstrings
+- 2026-08-19 :: Water the plants
+- 2026-08-19 :: Write 100 words :: Plateful notes
+- 2026-08-20 :: Cook at home :: sheet-pan chicken
+- 2026-08-20 :: Read before bed :: 10 pages, fell asleep
+- 2026-08-20 :: Run :: 5k with Imani
+- 2026-08-20 :: Water the plants :: balcony herbs
+- 2026-08-21 :: Read before bed :: The Long Quiet
+- 2026-08-21 :: Run :: easy 5k
+- 2026-08-21 :: Stretch :: hips and hamstrings
+- 2026-08-21 :: Write 100 words :: newsletter draft
+- 2026-08-22 :: Cook at home :: tacos night
+- 2026-08-22 :: Read before bed :: 10 pages, fell asleep
+- 2026-08-22 :: Run :: long run, 10k along the pier
+- 2026-08-22 :: Stretch :: 10 min
+- 2026-08-22 :: Write 100 words :: newsletter draft
+- 2026-08-23 :: Guitar :: one chord at a time
+- 2026-08-23 :: Meditate :: 10 min, wandered
+- 2026-08-23 :: Read before bed
+- 2026-08-23 :: Write 100 words
+- 2026-08-24 :: Cook at home :: miso noodles
+- 2026-08-24 :: Write 100 words :: journal
+- 2026-08-25 :: Read before bed :: Small Hours of the Garden
+- 2026-08-25 :: Run :: hill repeats
+- 2026-08-25 :: Write 100 words
+- 2026-08-26 :: Cook at home
+- 2026-08-26 :: Meditate :: 5 min
+- 2026-08-26 :: Run :: easy 5k
+- 2026-08-26 :: Write 100 words :: a thought for the garden
+- 2026-08-27 :: Cook at home :: soup
+- 2026-08-27 :: Stretch :: hips and hamstrings
+- 2026-08-27 :: Water the plants :: balcony herbs
+- 2026-08-27 :: Write 100 words :: newsletter draft
+- 2026-08-28 :: Cook at home :: soup
+- 2026-08-28 :: Read before bed
+- 2026-08-28 :: Stretch
+- 2026-08-29 :: Read before bed :: 10 pages, fell asleep
+- 2026-08-29 :: Run :: intervals, legs heavy
+- 2026-08-29 :: Stretch
+- 2026-08-30 :: Cook at home
+- 2026-08-30 :: Read before bed :: The Long Quiet
+- 2026-08-30 :: Run :: easy 5k
+- 2026-08-30 :: Write 100 words :: a thought for the garden
+- 2026-08-31 :: Read before bed :: The Long Quiet
+- 2026-08-31 :: Run :: hill repeats
+- 2026-08-31 :: Stretch :: hips and hamstrings
+- 2026-08-31 :: Write 100 words :: newsletter draft
+- 2026-09-01 :: Cook at home :: sheet-pan chicken
+- 2026-09-01 :: Guitar :: one chord at a time
+- 2026-09-01 :: Meditate :: 5 min
+- 2026-09-01 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-01 :: Stretch
+- 2026-09-01 :: Write 100 words :: Plateful notes
+- 2026-09-02 :: Cook at home :: sheet-pan chicken
+- 2026-09-02 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-02 :: Stretch :: 10 min
+- 2026-09-02 :: Water the plants
+- 2026-09-02 :: Write 100 words :: journal
+- 2026-09-03 :: Cook at home :: pasta with smoked paprika
+- 2026-09-03 :: Read before bed
+- 2026-09-03 :: Run :: long run, 10k along the pier
+- 2026-09-03 :: Write 100 words :: newsletter draft
+- 2026-09-04 :: Cook at home :: miso noodles
+- 2026-09-04 :: Meditate
+- 2026-09-04 :: Stretch :: hips and hamstrings
+- 2026-09-04 :: Write 100 words :: newsletter draft
+- 2026-09-05 :: Cook at home :: miso noodles
+- 2026-09-05 :: Guitar :: one chord at a time
+- 2026-09-05 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-05 :: Run :: 5k with Imani
+- 2026-09-05 :: Stretch
+- 2026-09-06 :: Cook at home :: pasta with smoked paprika
+- 2026-09-06 :: Guitar :: one chord at a time
+- 2026-09-06 :: Read before bed
+- 2026-09-06 :: Stretch :: hips and hamstrings
+- 2026-09-07 :: Guitar :: one chord at a time
+- 2026-09-07 :: Read before bed
+- 2026-09-07 :: Stretch
+- 2026-09-07 :: Write 100 words :: a thought for the garden
+- 2026-09-08 :: Cook at home :: pasta with smoked paprika
+- 2026-09-08 :: Stretch :: hips and hamstrings
+- 2026-09-08 :: Write 100 words
+- 2026-09-09 :: Cook at home :: tacos night
+- 2026-09-09 :: Guitar :: one chord at a time
+- 2026-09-09 :: Read before bed :: The Long Quiet
+- 2026-09-09 :: Run :: 5k with Imani
+- 2026-09-09 :: Stretch
+- 2026-09-09 :: Write 100 words :: newsletter draft
+- 2026-09-10 :: Cook at home :: tacos night
+- 2026-09-10 :: Deep clean the fridge
+- 2026-09-10 :: Guitar :: one chord at a time
+- 2026-09-10 :: Read before bed :: 20 pages
+- 2026-09-11 :: Cook at home
+- 2026-09-11 :: Meditate :: 5 min
+- 2026-09-11 :: Read before bed
+- 2026-09-11 :: Stretch :: hips and hamstrings
+- 2026-09-11 :: Water the plants
+- 2026-09-11 :: Write 100 words :: journal
+- 2026-09-12 :: Meditate :: 5 min
+- 2026-09-12 :: Read before bed
+- 2026-09-12 :: Run :: intervals, legs heavy
+- 2026-09-12 :: Write 100 words :: Plateful notes
+- 2026-09-13 :: Cook at home :: soup
+- 2026-09-13 :: Meditate :: 5 min
+- 2026-09-13 :: Read before bed :: The Long Quiet
+- 2026-09-13 :: Write 100 words
+- 2026-09-14 :: Cook at home :: tacos night
+- 2026-09-14 :: Meditate
+- 2026-09-14 :: Read before bed
+- 2026-09-14 :: Run :: intervals, legs heavy
+- 2026-09-15 :: Cook at home :: pasta with smoked paprika
+- 2026-09-15 :: Meditate :: 5 min
+- 2026-09-15 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-15 :: Stretch
+- 2026-09-15 :: Water the plants :: balcony herbs
+- 2026-09-16 :: Cook at home
+- 2026-09-16 :: Meditate
+- 2026-09-16 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-16 :: Stretch
+- 2026-09-16 :: Water the plants
+- 2026-09-16 :: Write 100 words :: a thought for the garden
+- 2026-09-17 :: Back up the laptop
+- 2026-09-17 :: Read before bed
+- 2026-09-17 :: Stretch
+- 2026-09-17 :: Update the net worth sheet
+- 2026-09-18 :: Cook at home :: sheet-pan chicken
+- 2026-09-18 :: Read before bed
+- 2026-09-18 :: Stretch
+- 2026-09-18 :: Water the plants :: balcony herbs
+- 2026-09-18 :: Write 100 words :: Plateful notes
+- 2026-09-19 :: Meditate :: 5 min
+- 2026-09-19 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-19 :: Run :: easy 5k
+- 2026-09-19 :: Write 100 words :: newsletter draft
+- 2026-09-20 :: Cook at home :: sheet-pan chicken
+- 2026-09-20 :: Run :: intervals, legs heavy
+- 2026-09-20 :: Stretch :: 10 min
+- 2026-09-20 :: Water the plants
+- 2026-09-21 :: Cook at home :: miso noodles
+- 2026-09-21 :: Meditate
+- 2026-09-21 :: Read before bed
+- 2026-09-21 :: Stretch
+- 2026-09-22 :: Cook at home :: miso noodles
+- 2026-09-22 :: Meditate :: 10 min, wandered
+- 2026-09-22 :: Water the plants
+- 2026-09-22 :: Write 100 words :: a thought for the garden
+- 2026-09-22 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-09-22 :: Weigh in :: from Life: Weight 80.2 kg
+- 2026-09-23 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-23 :: Run :: rain, treadmill 30 min
+- 2026-09-23 :: Stretch :: 10 min
+- 2026-09-23 :: Write 100 words :: Plateful notes
+- 2026-09-24 :: Cook at home :: pasta with smoked paprika
+- 2026-09-24 :: Read before bed :: Small Hours of the Garden
+- 2026-09-24 :: Run :: 5k with Imani
+- 2026-09-24 :: Water the plants
+- 2026-09-24 :: Write 100 words
+- 2026-09-25 :: Cook at home :: sheet-pan chicken
+- 2026-09-25 :: Meditate :: 10 min, wandered
+- 2026-09-25 :: Read before bed
+- 2026-09-25 :: Run :: intervals, legs heavy
+- 2026-09-25 :: Water the plants :: balcony herbs
+- 2026-09-25 :: Gym :: from Life: Squat, Romanian deadlift, Leg press
+- 2026-09-26 :: Cook at home :: miso noodles
+- 2026-09-26 :: Read before bed :: Small Hours of the Garden
+- 2026-09-26 :: Run :: rain, treadmill 30 min
+- 2026-09-26 :: Write 100 words :: a thought for the garden
+- 2026-09-27 :: Read before bed :: 10 pages, fell asleep
+- 2026-09-27 :: Water the plants :: balcony herbs
+- 2026-09-27 :: Write 100 words :: newsletter draft
+- 2026-09-28 :: Haircut
+- 2026-09-28 :: Run :: easy 5k
+- 2026-09-28 :: Write 100 words :: a thought for the garden
+- 2026-09-28 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-09-28 :: Weigh in :: from Life: Weight 79.9 kg
+- 2026-09-29 :: Cook at home
+- 2026-09-29 :: Water the plants
+- 2026-09-30 :: Read before bed
+- 2026-09-30 :: Run :: long run, 10k along the pier
+- 2026-09-30 :: Stretch :: 10 min
+- 2026-09-30 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-10-01 :: Cook at home :: sheet-pan chicken
+- 2026-10-01 :: Read before bed
+- 2026-10-02 :: Cook at home :: miso noodles
+- 2026-10-02 :: Read before bed
+- 2026-10-02 :: Stretch :: hips and hamstrings
+- 2026-10-02 :: Water the plants :: balcony herbs
+- 2026-10-02 :: Write 100 words
+- 2026-10-02 :: Gym :: from Life: Squat, Romanian deadlift, Leg press
+- 2026-10-03 :: Read before bed
+- 2026-10-03 :: Run :: easy 5k
+- 2026-10-04 :: Cook at home :: soup
+- 2026-10-04 :: Meditate :: 5 min
+- 2026-10-04 :: Read before bed
+- 2026-10-04 :: Stretch
+- 2026-10-04 :: Write 100 words :: a thought for the garden
+- 2026-10-04 :: Wash the gym bag
+- 2026-10-05 :: Cook at home :: pasta with smoked paprika
+- 2026-10-05 :: Run :: intervals, legs heavy
+- 2026-10-05 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-10-05 :: Weigh in :: from Life: Weight 79.6 kg
+- 2026-10-06 :: Read before bed
+- 2026-10-06 :: Stretch
+- 2026-10-06 :: Write 100 words :: Plateful notes
+- 2026-10-07 :: Cook at home :: soup
+- 2026-10-07 :: Read before bed :: 10 pages, fell asleep
+- 2026-10-07 :: Run :: hill repeats
+- 2026-10-07 :: Water the plants
+- 2026-10-07 :: Write 100 words
+- 2026-10-07 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-10-08 :: Read before bed :: The Long Quiet
+- 2026-10-08 :: Run :: easy 5k
+- 2026-10-08 :: Stretch :: 10 min
+- 2026-10-08 :: Write 100 words :: journal
+- 2026-10-09 :: Read before bed :: 10 pages, fell asleep
+- 2026-10-09 :: Water the plants :: balcony herbs
+- 2026-10-10 :: Cook at home :: pasta with smoked paprika
+- 2026-10-10 :: Meditate :: 10 min, wandered
+- 2026-10-10 :: Read before bed
+- 2026-10-10 :: Run :: easy 5k
+- 2026-10-10 :: Stretch
+- 2026-10-10 :: Write 100 words :: newsletter draft
+- 2026-10-11 :: Cook at home :: sheet-pan chicken
+- 2026-10-11 :: Meditate :: 5 min
+- 2026-10-11 :: Read before bed :: 20 pages
+- 2026-10-12 :: Cook at home :: tacos night
+- 2026-10-12 :: Read before bed
+- 2026-10-12 :: Run :: rain, treadmill 30 min
+- 2026-10-12 :: Stretch :: hips and hamstrings
+- 2026-10-12 :: Write 100 words :: journal
+- 2026-10-12 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-10-12 :: Weigh in :: from Life: Weight 79.8 kg
+- 2026-10-14 :: Read before bed
+- 2026-10-14 :: Run :: long run, 10k along the pier
+- 2026-10-14 :: Stretch :: hips and hamstrings
+- 2026-10-14 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-10-15 :: Cook at home :: soup
+- 2026-10-15 :: Read before bed :: The Long Quiet
+- 2026-10-15 :: Stretch
+- 2026-10-15 :: Water the plants
+- 2026-10-15 :: Write 100 words :: a thought for the garden
+- 2026-10-16 :: Read before bed :: Small Hours of the Garden
+- 2026-10-16 :: Run :: intervals, legs heavy
+- 2026-10-16 :: Write 100 words :: newsletter draft
+- 2026-10-16 :: Gym :: from Life: Squat, Romanian deadlift, Leg press
+- 2026-10-17 :: Cook at home :: soup
+- 2026-10-17 :: Read before bed :: 10 pages, fell asleep
+- 2026-10-17 :: Run :: rain, treadmill 30 min
+- 2026-10-17 :: Stretch
+- 2026-10-17 :: Update the net worth sheet
+- 2026-10-18 :: Cook at home :: pasta with smoked paprika
+- 2026-10-18 :: Read before bed :: The Long Quiet
+- 2026-10-18 :: Stretch
+- 2026-10-18 :: Write 100 words
+- 2026-10-19 :: Cook at home :: pasta with smoked paprika
+- 2026-10-19 :: Water the plants
+- 2026-10-19 :: Write 100 words :: journal
+- 2026-10-19 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-10-19 :: Weigh in :: from Life: Weight 79.1 kg
+- 2026-10-20 :: Back up the laptop
+- 2026-10-20 :: Cook at home :: tacos night
+- 2026-10-20 :: Meditate :: 5 min
+- 2026-10-20 :: Read before bed :: Small Hours of the Garden
+- 2026-10-20 :: Run :: intervals, legs heavy
+- 2026-10-20 :: Write 100 words :: a thought for the garden
+- 2026-10-21 :: Read before bed :: 10 pages, fell asleep
+- 2026-10-21 :: Run :: hill repeats
+- 2026-10-21 :: Water the plants :: balcony herbs
+- 2026-10-21 :: Write 100 words
+- 2026-10-21 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-10-22 :: Cook at home :: miso noodles
+- 2026-10-22 :: Run :: long run, 10k along the pier
+- 2026-10-22 :: Water the plants
+- 2026-10-22 :: Write 100 words :: Plateful notes
+- 2026-10-23 :: Cook at home :: miso noodles
+- 2026-10-23 :: Meditate
+- 2026-10-23 :: Read before bed :: The Long Quiet
+- 2026-10-23 :: Run :: long run, 10k along the pier
+- 2026-10-23 :: Stretch :: 10 min
+- 2026-10-23 :: Water the plants :: balcony herbs
+- 2026-10-23 :: Write 100 words :: Plateful notes
+- 2026-10-24 :: Read before bed
+- 2026-10-24 :: Write 100 words
+- 2026-10-25 :: Cook at home :: miso noodles
+- 2026-10-25 :: Meditate
+- 2026-10-25 :: Read before bed :: The Long Quiet
+- 2026-10-25 :: Run :: long run, 10k along the pier
+- 2026-10-25 :: Write 100 words
+- 2026-10-26 :: Read before bed :: The Long Quiet
+- 2026-10-26 :: Water the plants
+- 2026-10-26 :: Write 100 words :: newsletter draft
+- 2026-10-26 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-10-26 :: Weigh in :: from Life: Weight 78.9 kg
+- 2026-10-27 :: Meditate
+- 2026-10-27 :: Read before bed :: 20 pages
+- 2026-10-27 :: Write 100 words
+- 2026-10-28 :: Cook at home :: pasta with smoked paprika
+- 2026-10-28 :: Read before bed :: Small Hours of the Garden
+- 2026-10-28 :: Run :: easy 5k
+- 2026-10-28 :: Stretch :: hips and hamstrings
+- 2026-10-28 :: Water the plants :: balcony herbs
+- 2026-10-28 :: Write 100 words :: a thought for the garden
+- 2026-10-28 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-10-29 :: Cook at home :: pasta with smoked paprika
+- 2026-10-29 :: Meditate
+- 2026-10-29 :: Read before bed
+- 2026-10-29 :: Stretch :: hips and hamstrings
+- 2026-10-29 :: Write 100 words :: a thought for the garden
+- 2026-10-30 :: Cook at home
+- 2026-10-30 :: Meditate :: 10 min, wandered
+- 2026-10-30 :: Read before bed
+- 2026-10-30 :: Stretch :: 10 min
+- 2026-10-30 :: Gym :: from Life: Squat, Romanian deadlift, Leg press
+- 2026-10-31 :: Cook at home :: soup
+- 2026-10-31 :: Read before bed :: Small Hours of the Garden
+- 2026-10-31 :: Write 100 words :: newsletter draft
+- 2026-11-01 :: Cook at home :: miso noodles
+- 2026-11-01 :: Read before bed :: 10 pages, fell asleep
+- 2026-11-01 :: Run :: 5k with Imani
+- 2026-11-01 :: Stretch
+- 2026-11-02 :: Cook at home :: soup
+- 2026-11-02 :: Meditate :: 5 min
+- 2026-11-02 :: Read before bed
+- 2026-11-02 :: Run :: intervals, legs heavy
+- 2026-11-02 :: Stretch
+- 2026-11-02 :: Water the plants
+- 2026-11-02 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-11-02 :: Weigh in :: from Life: Weight 78.6 kg
+- 2026-11-03 :: Cook at home :: pasta with smoked paprika
+- 2026-11-03 :: Meditate
+- 2026-11-03 :: Read before bed
+- 2026-11-03 :: Water the plants
+- 2026-11-03 :: Write 100 words :: journal
+- 2026-11-04 :: Meditate :: 5 min
+- 2026-11-04 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-11-05 :: Cook at home :: tacos night
+- 2026-11-05 :: Meditate
+- 2026-11-05 :: Read before bed :: Small Hours of the Garden
+- 2026-11-05 :: Write 100 words :: a thought for the garden
+- 2026-11-06 :: Read before bed :: 20 pages
+- 2026-11-06 :: Run :: 5k with Imani
+- 2026-11-06 :: Stretch
+- 2026-11-06 :: Write 100 words :: Plateful notes
+- 2026-11-06 :: Gym :: from Life: Squat, Romanian deadlift, Leg press
+- 2026-11-07 :: Meditate :: 10 min, wandered
+- 2026-11-07 :: Read before bed :: 10 pages, fell asleep
+- 2026-11-07 :: Run :: 5k with Imani
+- 2026-11-07 :: Stretch
+- 2026-11-07 :: Water the plants :: balcony herbs
+- 2026-11-08 :: Cook at home :: soup
+- 2026-11-08 :: Read before bed :: 10 pages, fell asleep
+- 2026-11-08 :: Run :: hill repeats
+- 2026-11-08 :: Water the plants
+- 2026-11-08 :: Write 100 words :: a thought for the garden
+- 2026-11-09 :: Cook at home :: miso noodles
+- 2026-11-09 :: Meditate
+- 2026-11-09 :: Run :: hill repeats
+- 2026-11-09 :: Stretch :: hips and hamstrings
+- 2026-11-09 :: Write 100 words :: newsletter draft
+- 2026-11-09 :: Gym :: from Life: Bench press, Overhead press, Incline dumbbell press
+- 2026-11-09 :: Weigh in :: from Life: Weight 78.4 kg
+- 2026-11-10 :: Cook at home :: miso noodles
+- 2026-11-10 :: Read before bed
+- 2026-11-10 :: Write 100 words :: Plateful notes
+- 2026-11-11 :: Cook at home :: soup
+- 2026-11-11 :: Read before bed :: Small Hours of the Garden
+- 2026-11-11 :: Stretch
+- 2026-11-11 :: Water the plants :: balcony herbs
+- 2026-11-11 :: Write 100 words :: Plateful notes
+- 2026-11-11 :: Gym :: from Life: Deadlift, Lat pulldown, Seated cable row
+- 2026-11-12 :: Read before bed
+- 2026-11-12 :: Water the plants :: balcony herbs
+- 2026-11-12 :: Write 100 words :: Plateful notes
+- 2026-11-13 :: Cook at home :: soup
+- 2026-11-13 :: Meditate :: 10 min, wandered
+- 2026-11-13 :: Read before bed
+- 2026-11-13 :: Stretch
+- 2026-11-13 :: Write 100 words :: Plateful notes
+- 2026-11-13 :: Gym :: from Life: Squat, Romanian deadlift, Leg press

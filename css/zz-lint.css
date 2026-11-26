@@ -1,0 +1,4 @@
+/* Small rules that replace inline styles. */
+.hub-sa-probe { position: absolute; visibility: hidden; padding-top: env(safe-area-inset-top, 0px); }
+.hub-root textarea.hub-c1-measure { height: auto; }
+.hub-root input.hub-gw-in.hub-gw-typed { width: 190px; }

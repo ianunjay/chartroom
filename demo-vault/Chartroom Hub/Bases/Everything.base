@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.inFolder("Templates")'
+    - '!file.inFolder("Chartroom Hub")'
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - categories
+      - status
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC

@@ -1,0 +1,719 @@
+{
+ "settings": {
+  "schema": 2,
+  "userName": "Jules",
+  "folder": "Chartroom Hub",
+  "modulesFolder": "Chartroom Hub/Assistant",
+  "basesFolder": "Chartroom Hub/Bases",
+  "inboxPath": "Inbox.md",
+  "readyPath": "Ready.md",
+  "archivePath": "Inbox Archive.md",
+  "excludeFolders": [
+   "Templates",
+   "Chartroom Hub",
+   "Attachments",
+   "Categories"
+  ],
+  "statuses": "Inbox, Backlog, Incubating, Work-In-Progress, Complete, Published",
+  "ignoreCategories": "",
+  "workFolder": "Work",
+  "workTemplate": "Templates/Weekly To Do List Template.md",
+  "workTypeProp": "project",
+  "meetingPattern": "meeting|1-1|1:1",
+  "weeklyTag": "weeklytodo",
+  "readLaterTag": "to-read",
+  "readingFolder": "Clippings",
+  "captureKinds": "Idea | Ideas | Inbox\nThought | Thoughts\nJournal | Journal\nMeeting | Events | | Meetings\nClipping | Knowledge | | Clippings",
+  "weeklyPrefix": "Weekly Prep",
+  "weeklyTemplate": "Templates/Weekly Prep Template.md",
+  "customLenses": "Thoughts and journal | category:Journal,Thoughts",
+  "doneStatuses": "Complete, Published",
+  "readOnly": false,
+  "queueLimit": 15,
+  "linkOffer": true,
+  "takeaways": true,
+  "contentStages": "",
+  "readingLogPath": "",
+  "aiEverywhere": true,
+  "aiOff": [],
+  "aiAllow": {
+   "task": true,
+   "note": true,
+   "archive": true,
+   "status": true,
+   "prop": true,
+   "card": true
+  },
+  "aiStyle": "balanced",
+  "aiInstructions": "",
+  "aiBudget": 30000,
+  "aiTitlesOnly": false,
+  "aiConfirm": true,
+  "pomoWork": 25,
+  "pomoBreak": 5,
+  "pomoLong": 15,
+  "pomoEvery": 4,
+  "tooltips": true,
+  "habits": true,
+  "habitBar": true,
+  "hiddenPages": [],
+  "showCoach": true,
+  "peopleType": "Person",
+  "peopleFolder": "",
+  "reachGoal": 3,
+  "decisionsFolder": "Decisions",
+  "footprintsFolder": "Footprints",
+  "lettersFolder": "Letters",
+  "logFolder": "",
+  "quotesPath": "Quotes.md",
+  "footprintOffer": true,
+  "yearOffer": true,
+  "e1Trail": true,
+  "e1TrailParents": false,
+  "e1TrailMax": 12,
+  "e1Tw": false,
+  "e1TwPos": 50,
+  "e1TwDim": "off",
+  "e1TwDimAmt": 60,
+  "e1TwOn": "typing",
+  "e1Bl": true,
+  "e1BlPos": "below",
+  "e1BlMentions": false,
+  "e1BlSeen": true,
+  "e1BlOpen": false,
+  "e1BlProps": true,
+  "e1BlUnl": true,
+  "e1BlRel": true,
+  "e1BlIgnore": "",
+  "life": {
+   "hidden": []
+  }
+ },
+ "ui": {
+  "lens": {
+   "pipeline": {
+    "view": "Kanban",
+    "f": {},
+    "sortK": "md",
+    "dir": -1
+   },
+   "work": {
+    "view": "List",
+    "f": {},
+    "sortK": "md",
+    "dir": -1
+   },
+   "reading": {
+    "view": "Cards",
+    "f": {},
+    "sortK": "md",
+    "dir": -1
+   },
+   "everything": {
+    "view": "Table",
+    "f": {},
+    "sortK": "md",
+    "dir": -1
+   }
+  },
+  "cal": {
+   "mode": "month",
+   "by": "cr",
+   "cats": [],
+   "y": 2026
+  },
+  "mins": 30,
+  "eng": 1,
+  "skip": 0,
+  "density": "comfortable",
+  "lensKey": "pipeline",
+  "calNative": false,
+  "search": {
+   "q": "",
+   "saved": [
+    {
+     "name": "Open work docs",
+     "q": "in:Work status:Work-In-Progress"
+    },
+    {
+     "name": "Stale ideas",
+     "q": "cat:Ideas modified:<60d"
+    },
+    {
+     "name": "Ramen, ranked",
+     "q": "ramen rating"
+    }
+   ],
+   "hist": [
+    "status:Inbox",
+    "type:Meetings",
+    "is:orphan"
+   ],
+   "recent": []
+  },
+  "learn": {
+   "done": {},
+   "tourDone": false,
+   "dismissed": false
+  },
+  "tk": {
+   "view": "open",
+   "group": "due",
+   "sortField": "due",
+   "sortDir": 1
+  },
+  "habit": {
+   "hist": {
+    "2026-09-15": {
+     "w": 120,
+     "r": 15
+    },
+    "2026-09-17": {
+     "w": 240,
+     "r": 25,
+     "p": 2
+    },
+    "2026-09-19": {
+     "w": 200,
+     "r": 0,
+     "p": 4
+    },
+    "2026-09-21": {
+     "w": 120,
+     "r": 40
+    },
+    "2026-09-22": {
+     "w": 520,
+     "r": 25
+    },
+    "2026-09-23": {
+     "w": 0,
+     "r": 25
+    },
+    "2026-09-24": {
+     "w": 120,
+     "r": 25,
+     "p": 3
+    },
+    "2026-09-25": {
+     "w": 700,
+     "r": 0,
+     "p": 2
+    },
+    "2026-09-26": {
+     "w": 1600,
+     "r": 40,
+     "p": 1
+    },
+    "2026-09-27": {
+     "w": 1200,
+     "r": 40
+    },
+    "2026-09-28": {
+     "w": 380,
+     "r": 25
+    },
+    "2026-09-29": {
+     "w": 120,
+     "r": 0
+    },
+    "2026-09-30": {
+     "w": 520,
+     "r": 10
+    },
+    "2026-10-01": {
+     "w": 700,
+     "r": 15,
+     "p": 1
+    },
+    "2026-10-03": {
+     "w": 800,
+     "r": 0
+    },
+    "2026-10-04": {
+     "w": 200,
+     "r": 25
+    },
+    "2026-10-05": {
+     "w": 240,
+     "r": 10
+    },
+    "2026-10-06": {
+     "w": 520,
+     "r": 15,
+     "p": 1
+    },
+    "2026-10-07": {
+     "w": 380,
+     "r": 40
+    },
+    "2026-10-09": {
+     "w": 700,
+     "r": 25
+    },
+    "2026-10-10": {
+     "w": 800,
+     "r": 40
+    },
+    "2026-10-11": {
+     "w": 200,
+     "r": 15
+    },
+    "2026-10-12": {
+     "w": 380,
+     "r": 0,
+     "p": 3
+    },
+    "2026-10-13": {
+     "w": 120,
+     "r": 15
+    },
+    "2026-10-14": {
+     "w": 0,
+     "r": 0
+    },
+    "2026-10-15": {
+     "w": 120,
+     "r": 15
+    },
+    "2026-10-16": {
+     "w": 380,
+     "r": 10
+    },
+    "2026-10-17": {
+     "w": 450,
+     "r": 0,
+     "p": 2
+    },
+    "2026-10-18": {
+     "w": 450,
+     "r": 0
+    },
+    "2026-10-19": {
+     "w": 240,
+     "r": 10,
+     "p": 4
+    },
+    "2026-10-20": {
+     "w": 520,
+     "r": 25,
+     "p": 2
+    },
+    "2026-10-21": {
+     "w": 520,
+     "r": 25
+    },
+    "2026-10-22": {
+     "w": 380,
+     "r": 40
+    },
+    "2026-10-23": {
+     "w": 380,
+     "r": 15,
+     "p": 4
+    },
+    "2026-10-26": {
+     "w": 120,
+     "r": 0,
+     "p": 1
+    },
+    "2026-10-28": {
+     "w": 520,
+     "r": 0
+    },
+    "2026-10-29": {
+     "w": 0,
+     "r": 0
+    },
+    "2026-10-30": {
+     "w": 240,
+     "r": 10
+    },
+    "2026-10-31": {
+     "w": 200,
+     "r": 15
+    },
+    "2026-11-01": {
+     "w": 1200,
+     "r": 10,
+     "p": 1
+    },
+    "2026-11-02": {
+     "w": 700,
+     "r": 10
+    },
+    "2026-11-03": {
+     "w": 520,
+     "r": 0,
+     "p": 3
+    },
+    "2026-11-04": {
+     "w": 520,
+     "r": 0
+    },
+    "2026-11-05": {
+     "w": 700,
+     "r": 0
+    },
+    "2026-11-06": {
+     "w": 240,
+     "r": 0
+    },
+    "2026-11-07": {
+     "w": 1600,
+     "r": 25,
+     "p": 2
+    },
+    "2026-11-08": {
+     "w": 450,
+     "r": 0
+    },
+    "2026-11-09": {
+     "w": 120,
+     "r": 0
+    },
+    "2026-11-10": {
+     "w": 0,
+     "r": 0
+    },
+    "2026-11-11": {
+     "w": 120,
+     "r": 40
+    },
+    "2026-11-12": {
+     "w": 900,
+     "r": 40
+    },
+    "2026-11-13": {
+     "w": 240,
+     "r": 0,
+     "p": 2
+    }
+   },
+   "read": {},
+   "sessions": [
+    {
+     "d": "2026-11-12",
+     "min": 25,
+     "words": 310
+    },
+    {
+     "d": "2026-11-09",
+     "min": 10,
+     "words": 140
+    },
+    {
+     "d": "2026-11-05",
+     "min": 25,
+     "words": 420
+    }
+   ],
+   "goals": {
+    "words": 300,
+    "read": 15,
+    "tasks": 3
+   }
+  },
+  "stats": {
+   "metric": "notes",
+   "range": 30,
+   "goalOn": true,
+   "lab": true
+  },
+  "revisit": {
+   "items": {
+    "Notes are for future me, not for now me.md": {
+     "n": 2,
+     "due": "2026-11-14",
+     "last": "2026-10-29",
+     "retired": false
+    },
+    "Constraints make the work better.md": {
+     "n": 1,
+     "due": "2026-11-17",
+     "last": "2026-11-11",
+     "retired": false
+    },
+    "Friends are made in the boring middle.md": {
+     "n": 3,
+     "due": "2026-11-14",
+     "last": "2026-11-07",
+     "retired": false
+    },
+    "Why I keep a notes vault.md": {
+     "n": 0,
+     "due": "",
+     "last": "2026-10-15",
+     "retired": true
+    }
+   }
+  },
+  "content": {
+   "items": [
+    {
+     "id": "p1",
+     "title": "What I learned shipping alerts",
+     "stage": 4,
+     "note": "What I learned shipping alerts.md",
+     "created": "2026-10-05",
+     "moved": "2026-11-02"
+    },
+    {
+     "id": "p2",
+     "title": "Reel: one dish per city",
+     "stage": 0,
+     "note": "",
+     "created": "2026-11-05",
+     "moved": "2026-11-05"
+    },
+    {
+     "id": "p3",
+     "title": "Newsletter: the slow web, a month later",
+     "stage": 1,
+     "note": "",
+     "created": "2026-10-25",
+     "moved": "2026-11-08"
+    },
+    {
+     "id": "p4",
+     "title": "Post: how I rate restaurants",
+     "stage": 2,
+     "note": "",
+     "created": "2026-10-20",
+     "moved": "2026-11-10"
+    },
+    {
+     "id": "p5",
+     "title": "Reel: ten-minute miso noodles",
+     "stage": 3,
+     "note": "",
+     "created": "2026-10-15",
+     "moved": "2026-11-12"
+    }
+   ]
+  },
+  "events": {
+   "2026-10-05": {
+    "triage": 5,
+    "backlog": 5
+   },
+   "2026-10-07": {
+    "outcome": 1,
+    "capture": 4,
+    "card": 2
+   },
+   "2026-10-08": {
+    "backlog": 3
+   },
+   "2026-10-09": {
+    "backlog": 1,
+    "card": 2,
+    "triage": 2
+   },
+   "2026-10-11": {
+    "backlog": 5,
+    "triage": 4,
+    "outcome": 3
+   },
+   "2026-10-12": {
+    "triage": 1,
+    "capture": 5,
+    "backlog": 2
+   },
+   "2026-10-13": {
+    "triage": 1
+   },
+   "2026-10-14": {
+    "card": 5,
+    "triage": 3
+   },
+   "2026-10-15": {
+    "triage": 3,
+    "capture": 4
+   },
+   "2026-10-18": {
+    "triage": 5,
+    "card": 1,
+    "outcome": 4
+   },
+   "2026-10-22": {
+    "backlog": 5
+   },
+   "2026-10-25": {
+    "card": 5,
+    "backlog": 1,
+    "capture": 2
+   },
+   "2026-10-26": {
+    "capture": 5
+   },
+   "2026-10-27": {
+    "capture": 4
+   },
+   "2026-10-28": {
+    "card": 3,
+    "triage": 4,
+    "outcome": 5
+   },
+   "2026-10-29": {
+    "card": 5,
+    "triage": 3
+   },
+   "2026-11-01": {
+    "triage": 1,
+    "backlog": 4
+   },
+   "2026-11-02": {
+    "triage": 4
+   },
+   "2026-11-03": {
+    "outcome": 3,
+    "capture": 2,
+    "backlog": 3
+   },
+   "2026-11-06": {
+    "backlog": 4
+   },
+   "2026-11-07": {
+    "triage": 4,
+    "card": 5,
+    "outcome": 4
+   },
+   "2026-11-08": {
+    "outcome": 3
+   },
+   "2026-11-09": {
+    "capture": 5,
+    "outcome": 4
+   },
+   "2026-11-10": {
+    "backlog": 3
+   },
+   "2026-11-11": {
+    "card": 1,
+    "capture": 2
+   },
+   "2026-11-13": {
+    "outcome": 2,
+    "capture": 3
+   }
+  },
+  "people": {
+   "rec": {
+    "References/Imani Brooks.md": {
+     "ask": [
+      "How did the half-marathon plan go?",
+      "Is the Thursday run club still on?"
+     ]
+    },
+    "References/Mira Castellanos.md": {
+     "ask": [
+      "Ask about the new flat",
+      "Birthday plan for the 18th"
+     ],
+     "last": "2026-11-05"
+    },
+    "References/Oskar Lindgren.md": {
+     "ask": [
+      "Ask about the promotion packet",
+      "Bring the book he lent me"
+     ]
+    },
+    "References/Sam Whitaker.md": {
+     "snooze": "2026-11-16",
+     "ask": [
+      "Did the move to Cedar Point happen?"
+     ]
+    },
+    "References/Avery Brandt.md": {
+     "paused": true
+    }
+   },
+   "custom": [
+    {
+     "id": "c-plants",
+     "title": "Water the neighbours' plants",
+     "cad": 14,
+     "last": "2026-11-05",
+     "kind": "routine"
+    }
+   ],
+   "stepSnz": {},
+   "rules": []
+  },
+  "brag": {
+   "per": "q",
+   "exc": {},
+   "imp": {
+    "Work/Shipped alerts v1.md": "Usage alerts reached 40% of active workspaces in the first month.",
+    "Work/Usage-based alerts spec.md": "Wrote the spec that three teams signed off on in one review round.",
+    "Work/Customer interview synthesis.md": "Turned twelve interviews into the three problems the roadmap now targets.",
+    "Work/Q3 retro.md": "Ran the retro that moved release reviews to Thursdays."
+   }
+  },
+  "outEdit": false,
+  "log": {
+   "kinds": [
+    {
+     "type": "Restaurants",
+     "category": "Places",
+     "folder": "",
+     "hue": "rose"
+    },
+    {
+     "type": "Books",
+     "category": "Media",
+     "folder": "",
+     "hue": "sky"
+    },
+    {
+     "type": "Movies",
+     "category": "Media",
+     "folder": "",
+     "hue": "butter"
+    },
+    {
+     "type": "Drinks",
+     "category": "Food",
+     "folder": "",
+     "hue": "sage"
+    }
+   ],
+   "props": {},
+   "custom": [],
+   "cur": "k-restaurants"
+  },
+  "decide": {
+   "cur": "dinner",
+   "seed": 0,
+   "presets": [
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "type": "Restaurants",
+     "icon": "fork"
+    },
+    {
+     "id": "movie",
+     "name": "Movie night",
+     "type": "Movies",
+     "icon": "film"
+    },
+    {
+     "id": "read",
+     "name": "What to read",
+     "type": "Books",
+     "icon": "book"
+    }
+   ]
+  },
+  "p6": {
+   "archMonths": 12,
+   "layout": "grid"
+  },
+  "c1mig": true,
+  "todayAll": true,
+  "capStage": "sort",
+  "navMin": false
+ }
+}

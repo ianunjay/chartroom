@@ -1,0 +1,38 @@
+filters:
+  and:
+    - '!file.inFolder("Templates")'
+    - '!file.inFolder("Chartroom Hub")'
+    - '!status.isEmpty()'
+views:
+  - type: kanban
+    name: Board
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - categories
+      - type
+      - topics
+  - type: cards
+    name: Cards
+    order:
+      - file.name
+      - status
+      - categories
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - status
+      - categories
+      - type
+      - topics
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
